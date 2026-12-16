@@ -7,8 +7,8 @@
   "coord_decimals": 3,
   "sources_configured": 29,
   "sources_attempted": 29,
-  "successful_sources": 24,
-  "failed_sources": 5,
+  "successful_sources": 27,
+  "failed_sources": 2,
   "local_media_sources": 11,
   "social_targets": 7,
   "social_feeds_active": 7,
@@ -31,7 +31,7 @@
       "name": "Google Actualités — Mali",
       "kind": "rss",
       "status": "ok",
-      "articles": 60
+      "articles": 61
     },
     {
       "name": "Google Actualités — Niger",
@@ -43,13 +43,13 @@
       "name": "Google Actualités — Burkina Faso",
       "kind": "rss",
       "status": "ok",
-      "articles": 64
+      "articles": 67
     },
     {
       "name": "Google Actualités — Mauritanie",
       "kind": "rss",
       "status": "ok",
-      "articles": 59
+      "articles": 63
     },
     {
       "name": "Google Actualités — Tchad",
@@ -61,7 +61,7 @@
       "name": "RFI Afrique",
       "kind": "rss",
       "status": "ok",
-      "articles": 23
+      "articles": 24
     },
     {
       "name": "France 24 Afrique",
@@ -72,9 +72,8 @@
     {
       "name": "ONU Info Afrique",
       "kind": "rss",
-      "status": "error",
-      "articles": 0,
-      "error": "not well-formed (invalid token): line 1, column 0"
+      "status": "ok",
+      "articles": 30
     },
     {
       "name": "DW Afrique",
@@ -103,16 +102,14 @@
     {
       "name": "LeFaso.net",
       "kind": "rss",
-      "status": "error",
-      "articles": 0,
-      "error": "Échec HTTP après 3 essais : HTTP Error 415: Unsupported Media Type"
+      "status": "ok",
+      "articles": 80
     },
     {
       "name": "Sahara Médias",
       "kind": "rss",
-      "status": "error",
-      "articles": 0,
-      "error": "Échec HTTP après 3 essais : HTTP Error 415: Unsupported Media Type"
+      "status": "ok",
+      "articles": 10
     },
     {
       "name": "Tchadinfos",
@@ -161,13 +158,13 @@
       "name": "X indexé — @StudioTamani",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 5
+      "articles": 6
     },
     {
       "name": "X indexé — @Malijetactu",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 5
+      "articles": 4
     },
     {
       "name": "X indexé — @maliactu",
@@ -179,7 +176,7 @@
       "name": "X indexé — @actuniger",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 6
+      "articles": 7
     },
     {
       "name": "X indexé — @burkina24",
@@ -200,13 +197,13 @@
       "articles": 11
     }
   ],
-  "articles_fetched": 564,
-  "unique_articles": 538,
-  "fresh_signals": 163,
-  "retained_signals": 250,
+  "articles_fetched": 694,
+  "unique_articles": 668,
+  "fresh_signals": 153,
+  "retained_signals": 242,
   "manual_events": 0,
-  "published_events": 250,
-  "mapped_events": 131,
-  "generated_at_utc": "2026-12-16T02:36:47+00:00",
-  "duration_seconds": 43.1
+  "published_events": 242,
+  "mapped_events": 128,
+  "generated_at_utc": "2026-12-16T17:32:02+00:00",
+  "duration_seconds": 40.53
 }
