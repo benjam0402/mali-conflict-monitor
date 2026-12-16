@@ -1,14 +1,14 @@
 {
-  "window_start": "2026-10-31",
-  "publication_cutoff": "2026-12-13",
+  "window_start": "2026-11-01",
+  "publication_cutoff": "2026-12-14",
   "lookback_days": 14,
   "retention_days": 45,
   "min_days_delay": 2,
   "coord_decimals": 3,
   "sources_configured": 29,
   "sources_attempted": 29,
-  "successful_sources": 27,
-  "failed_sources": 2,
+  "successful_sources": 24,
+  "failed_sources": 5,
   "local_media_sources": 11,
   "social_targets": 7,
   "social_feeds_active": 7,
@@ -31,7 +31,7 @@
       "name": "Google Actualités — Mali",
       "kind": "rss",
       "status": "ok",
-      "articles": 54
+      "articles": 60
     },
     {
       "name": "Google Actualités — Niger",
@@ -43,19 +43,19 @@
       "name": "Google Actualités — Burkina Faso",
       "kind": "rss",
       "status": "ok",
-      "articles": 60
+      "articles": 64
     },
     {
       "name": "Google Actualités — Mauritanie",
       "kind": "rss",
       "status": "ok",
-      "articles": 53
+      "articles": 59
     },
     {
       "name": "Google Actualités — Tchad",
       "kind": "rss",
       "status": "ok",
-      "articles": 26
+      "articles": 29
     },
     {
       "name": "RFI Afrique",
@@ -72,8 +72,9 @@
     {
       "name": "ONU Info Afrique",
       "kind": "rss",
-      "status": "ok",
-      "articles": 30
+      "status": "error",
+      "articles": 0,
+      "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "name": "DW Afrique",
@@ -102,14 +103,16 @@
     {
       "name": "LeFaso.net",
       "kind": "rss",
-      "status": "ok",
-      "articles": 39
+      "status": "error",
+      "articles": 0,
+      "error": "Échec HTTP après 3 essais : HTTP Error 415: Unsupported Media Type"
     },
     {
       "name": "Sahara Médias",
       "kind": "rss",
-      "status": "ok",
-      "articles": 10
+      "status": "error",
+      "articles": 0,
+      "error": "Échec HTTP après 3 essais : HTTP Error 415: Unsupported Media Type"
     },
     {
       "name": "Tchadinfos",
@@ -176,13 +179,13 @@
       "name": "X indexé — @actuniger",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 5
+      "articles": 6
     },
     {
       "name": "X indexé — @burkina24",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 10
+      "articles": 12
     },
     {
       "name": "X indexé — @ONUMauritanie",
@@ -197,13 +200,13 @@
       "articles": 11
     }
   ],
-  "articles_fetched": 621,
-  "unique_articles": 602,
-  "fresh_signals": 151,
+  "articles_fetched": 564,
+  "unique_articles": 538,
+  "fresh_signals": 163,
   "retained_signals": 250,
   "manual_events": 0,
   "published_events": 250,
-  "mapped_events": 124,
-  "generated_at_utc": "2026-12-15T02:35:27+00:00",
-  "duration_seconds": 40.77
+  "mapped_events": 131,
+  "generated_at_utc": "2026-12-16T02:36:47+00:00",
+  "duration_seconds": 43.1
 }
