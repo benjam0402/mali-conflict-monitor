@@ -1,6 +1,6 @@
 {
-  "window_start": "2026-11-01",
-  "publication_cutoff": "2026-12-14",
+  "window_start": "2026-11-02",
+  "publication_cutoff": "2026-12-15",
   "lookback_days": 14,
   "retention_days": 45,
   "min_days_delay": 2,
@@ -43,25 +43,25 @@
       "name": "Google Actualités — Burkina Faso",
       "kind": "rss",
       "status": "ok",
-      "articles": 67
+      "articles": 65
     },
     {
       "name": "Google Actualités — Mauritanie",
       "kind": "rss",
       "status": "ok",
-      "articles": 63
+      "articles": 74
     },
     {
       "name": "Google Actualités — Tchad",
       "kind": "rss",
       "status": "ok",
-      "articles": 29
+      "articles": 32
     },
     {
       "name": "RFI Afrique",
       "kind": "rss",
       "status": "ok",
-      "articles": 24
+      "articles": 23
     },
     {
       "name": "France 24 Afrique",
@@ -79,7 +79,7 @@
       "name": "DW Afrique",
       "kind": "rss",
       "status": "ok",
-      "articles": 11
+      "articles": 12
     },
     {
       "name": "Studio Tamani",
@@ -103,7 +103,7 @@
       "name": "LeFaso.net",
       "kind": "rss",
       "status": "ok",
-      "articles": 80
+      "articles": 85
     },
     {
       "name": "Sahara Médias",
@@ -158,7 +158,7 @@
       "name": "X indexé — @StudioTamani",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 6
+      "articles": 5
     },
     {
       "name": "X indexé — @Malijetactu",
@@ -170,7 +170,7 @@
       "name": "X indexé — @maliactu",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 3
+      "articles": 2
     },
     {
       "name": "X indexé — @actuniger",
@@ -182,7 +182,7 @@
       "name": "X indexé — @burkina24",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 12
+      "articles": 13
     },
     {
       "name": "X indexé — @ONUMauritanie",
@@ -194,16 +194,16 @@
       "name": "X indexé — @tchadinfos",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 11
+      "articles": 8
     }
   ],
-  "articles_fetched": 694,
-  "unique_articles": 668,
-  "fresh_signals": 153,
-  "retained_signals": 242,
+  "articles_fetched": 707,
+  "unique_articles": 672,
+  "fresh_signals": 160,
+  "retained_signals": 250,
   "manual_events": 0,
-  "published_events": 242,
-  "mapped_events": 128,
-  "generated_at_utc": "2026-12-16T17:32:02+00:00",
-  "duration_seconds": 40.53
+  "published_events": 250,
+  "mapped_events": 123,
+  "generated_at_utc": "2026-12-17T13:42:52+00:00",
+  "duration_seconds": 47.59
 }
