@@ -2,14 +2,14 @@
   "type": "FeatureCollection",
   "metadata": {
     "title": "Sahel Conflict Monitor — signaux médiatiques et sociaux publics",
-    "last_updated": "2026-12-17T13:42:52+00:00",
-    "generated_at": "2026-12-17T13:42:52+00:00",
-    "latest_signal_date": "2026-12-15",
+    "last_updated": "2026-12-18T13:17:34+00:00",
+    "generated_at": "2026-12-18T13:17:34+00:00",
+    "latest_signal_date": "2026-12-16",
     "event_count": 250,
-    "mapped_event_count": 123,
+    "mapped_event_count": 126,
     "source_summary": {
-      "window_start": "2026-11-02",
-      "publication_cutoff": "2026-12-15",
+      "window_start": "2026-11-03",
+      "publication_cutoff": "2026-12-16",
       "lookback_days": 14,
       "retention_days": 45,
       "min_days_delay": 2,
@@ -40,7 +40,7 @@
           "name": "Google Actualités — Mali",
           "kind": "rss",
           "status": "ok",
-          "articles": 61
+          "articles": 63
         },
         {
           "name": "Google Actualités — Niger",
@@ -52,19 +52,19 @@
           "name": "Google Actualités — Burkina Faso",
           "kind": "rss",
           "status": "ok",
-          "articles": 65
+          "articles": 66
         },
         {
           "name": "Google Actualités — Mauritanie",
           "kind": "rss",
           "status": "ok",
-          "articles": 74
+          "articles": 80
         },
         {
           "name": "Google Actualités — Tchad",
           "kind": "rss",
           "status": "ok",
-          "articles": 32
+          "articles": 29
         },
         {
           "name": "RFI Afrique",
@@ -88,7 +88,7 @@
           "name": "DW Afrique",
           "kind": "rss",
           "status": "ok",
-          "articles": 12
+          "articles": 11
         },
         {
           "name": "Studio Tamani",
@@ -112,7 +112,7 @@
           "name": "LeFaso.net",
           "kind": "rss",
           "status": "ok",
-          "articles": 85
+          "articles": 93
         },
         {
           "name": "Sahara Médias",
@@ -173,7 +173,7 @@
           "name": "X indexé — @Malijetactu",
           "kind": "social_rss",
           "status": "ok",
-          "articles": 4
+          "articles": 3
         },
         {
           "name": "X indexé — @maliactu",
@@ -191,7 +191,7 @@
           "name": "X indexé — @burkina24",
           "kind": "social_rss",
           "status": "ok",
-          "articles": 13
+          "articles": 18
         },
         {
           "name": "X indexé — @ONUMauritanie",
@@ -203,22 +203,780 @@
           "name": "X indexé — @tchadinfos",
           "kind": "social_rss",
           "status": "ok",
-          "articles": 8
+          "articles": 9
         }
       ],
-      "articles_fetched": 707,
-      "unique_articles": 672,
-      "fresh_signals": 160,
+      "articles_fetched": 725,
+      "unique_articles": 691,
+      "fresh_signals": 176,
       "retained_signals": 250,
       "manual_events": 0,
       "published_events": 250,
-      "mapped_events": 123,
-      "generated_at_utc": "2026-12-17T13:42:52+00:00",
-      "duration_seconds": 47.59
+      "mapped_events": 126,
+      "generated_at_utc": "2026-12-18T13:17:34+00:00",
+      "duration_seconds": 36.59
     },
     "warning": "Ces points sont des signaux issus de médias publics, pas des faits indépendamment confirmés. Les coordonnées représentent au mieux le centre approximatif d'une localité citée."
   },
   "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.979,
+          18.086
+        ]
+      },
+      "properties": {
+        "id": "media_1ab20d86adc24807",
+        "date": "2026-12-16",
+        "title": "​Sénégal-Mauritanie : Dakar et Nouakchott scellent un nouvel accord face aux défis sécuritaires et migratoires",
+        "location": "Nouakchott",
+        "region": "Mauritanie",
+        "country": "Mauritanie",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "​Sénégal-Mauritanie : Dakar et Nouakchott scellent un nouvel accord face aux défis sécuritaires et migratoires Pressafrik",
+        "source": "Pressafrik",
+        "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdVFFeHVzcldVaHRlOWpydjROMmFfNjJoMzZNVUNhOVU3UXFHR1YzTkhXRmdGVlhaNnVHTU5EOG5kdlFDbkR6Wm5zY05OVUFKdDdIdWpDaGRvTzlmYmExcHdIUnZCVVphQkgyaVRNQ0tkOEc4UW1ZRllZZmJfenM2QnB6NEVnMHFqSms4NEhzMVcyTkNXR2Rna0lGeHNjM0xWbnFMaDdoTTdsaHo2T0JqdW9nZWt2THZjWTNYVEd2dElPcmhhc0VBc3JyeWIxWG9xNkgxN3dOYTVKZzFLaHgxZmtzcWFLS2N1d1U1dA?oc=5",
+        "source_system": "Google Actualités — Mauritanie",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.15,
+          11.183
+        ]
+      },
+      "properties": {
+        "id": "media_908c08eef6cbfd81",
+        "date": "2026-12-16",
+        "title": "Yanfolila : les FAMa libèrent dix-huit otages chinois et récupèrent deux véhicules Hilux double cabine",
+        "location": "Yanfolila",
+        "region": "Sikasso",
+        "country": "Mali",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "FAMa / État malien",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Yanfolila : les FAMa libèrent dix-huit otages chinois et récupèrent deux véhicules Hilux double cabine Maliweb",
+        "source": "Maliweb",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWmlfdTRqVkpDX25zaW1HRTdoR2lsbHU4aUloUlN5eVNWcXJMVTk2NmRoRE1FRnVxaFlsOTUtdU5DblVVT0tVQVN3QVU4ZDVrSEVFekNGTkkxSlpZZjNfUHhienE5M2FIb3N1UC1vUkxpd2hHYXVsWlgxREtONXBWNHRtSW9NUEZ2eVJUQ3hCc1NaWjFvemNwZUdMV0IzOWZHYmxsVmtpM2tVY0Q1?oc=5",
+        "source_system": "Google Actualités — Mali",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "media_3442482d3030af53",
+        "date": "2026-12-16",
+        "title": "Terrorisme : la CEDEAO veut activer sa brigade d'ici à juillet 2027",
+        "location": "Mali — lieu à confirmer",
+        "region": "Mali",
+        "country": "Mali",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "Les dirigeants ouest-africains ont validé un déploiement par étape. Le quartier général sera installé au Nigéria.",
+        "source": "Malijet",
+        "source_url": "https://malijet.com/actualite-sur-afrique/313288-terrorisme-la-cedeao-veut-activer-sa-brigade-dici-a-juill.html",
+        "source_system": "Malijet",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.979,
+          18.086
+        ]
+      },
+      "properties": {
+        "id": "media_dbd6cfbf880b1806",
+        "date": "2026-12-16",
+        "title": "Sénégal-Mauritanie | Coopération : Dakar et Nouakchott relancent leur partenariat stratégique",
+        "location": "Nouakchott",
+        "region": "Mauritanie",
+        "country": "Mauritanie",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Sénégal-Mauritanie | Coopération : Dakar et Nouakchott relancent leur partenariat stratégique Afrimag",
+        "source": "Afrimag",
+        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTUdTOXVMVFM3VzNZMVNtMVZhWnVacUJpdlI3SFBZVXFJeXBXNjdsX2JSMmcyU0NLWVRIcFdWdUF5X01jQnlfalB6eEJZdkw2bU9FWU9vQkJVeUppczJySG4yNlpNcEtNM2xfTkhVS3hfaFZtaUNNN2wyYXQzVWN6Qg?oc=5",
+        "source_system": "Google Actualités — Mauritanie",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "media_4bd102658285c6ad",
+        "date": "2026-12-16",
+        "title": "Sécurité au Sahel : l’UE crée une mission de formation et d’équipement pour les armées mauritanienne et tchadienne",
+        "location": "Mauritanie — lieu à confirmer",
+        "region": "Mauritanie",
+        "country": "Mauritanie",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "Sécurité au Sahel : l’UE crée une mission de formation et d’équipement pour les armées mauritanienne et tchadienne Points Chauds Online",
+        "source": "Points Chauds Online",
+        "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS0FDVzU4UU85ckRPbEdaS05PZUlhS1JkM0NVZGhCRXlUR25WWGN6OXNsSmZDQm5wNTJsUVJCUVk4TmZuS3RyRG1JQXYtY09jN09ZaXhmYThrRnRybkctcWs2ZHU4MjRabF9ocXVLa0xMc20wSWFDOVgzTTE3Qk13Z09qcEkxUEUwbV96cjlLMmxHd0dpdlJhVHA5a1RFZjVhSmlsYnlSeU1DTkpudEVxam5xd05WWk43cjZhdm9tMkhyeEg1cEx4VzdvYkVBbG5jbzlv?oc=5",
+        "source_system": "Google Actualités — Mauritanie",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.975,
+          12.609
+        ]
+      },
+      "properties": {
+        "id": "media_8a6fbce1286d9d96",
+        "date": "2026-12-16",
+        "title": "Royal Air Maroc maintient ses vols entre Casablanca et Bamako malgré l'offensive jihadiste au Mali",
+        "location": "Bamako",
+        "region": "Bamako",
+        "country": "Mali",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Royal Air Maroc maintient ses vols entre Casablanca et Bamako malgré l'offensive jihadiste au Mali https://horticulture-abadie-pyrenees.com/",
+        "source": "https://horticulture-abadie-pyrenees.com/",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kLVNHTE5aS2hwTV9ITHhtbzRpcGdrYU4zMDhYaUhMMXdzd1B5WGIxXy01MTVCOE55TEx3ajFzZHlnWWJsZ2FmcnpfdEt3Q28wRlhyOV9jOUF4NDRXWk84WXlqTkEyQWdwclEzVHg2bU4?oc=5",
+        "source_system": "Google Actualités — Mali",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.979,
+          18.086
+        ]
+      },
+      "properties": {
+        "id": "media_01718a843c8607e8",
+        "date": "2026-12-16",
+        "title": "Nouakchott: Examen des moyens de renforcement de la coopération entre la Mauritanie, le Maroc et le Sénégal en matière de décentralisation et de développement local",
+        "location": "Nouakchott",
+        "region": "Mauritanie",
+        "country": "Mauritanie",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Nouakchott: Examen des moyens de renforcement de la coopération entre la Mauritanie, le Maroc et le Sénégal en matière de décentralisation et de développement local | MapNews",
+        "source": "| MapNews",
+        "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLWJBV3l0V3ZmNFVPVHBwZUdmaUFhM29MWXdKakxGR0U3X1FRNnRBSjZneU1sQW4wbm51amxqNjFselFkSzFPSkd6aG1PTHJiQ1luSWpzdHNMWXhMcDZoTDNxNkxHdEZ2UUQ0dXVYbWZ4dXY3Rkxuc1NiTWt3c0lZaHVWc0dtc1oxaEV1UWdlNUpXejZPWmJXbXQwT0xySGdNeC1aaDY1R1d1c1FsUDE5VEI1VDAtLWFNcDVZczNzTGtyM1FSS2pTMC1YUldfTnZlM0RV?oc=5",
+        "source_system": "Google Actualités — Mauritanie",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11,
+          13.514
+        ]
+      },
+      "properties": {
+        "id": "media_bf38d54baf386ea0",
+        "date": "2026-12-16",
+        "title": "Niger–Russie : à Niamey, l’ONG EMMNR poursuit ses cours gratuits de langue russe et attire de nouveaux apprenants",
+        "location": "Niamey",
+        "region": "Niamey",
+        "country": "Niger",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Niger–Russie : à Niamey, l’ONG EMMNR poursuit ses cours gratuits de langue russe et attire de nouveaux apprenants ActuNiger",
+        "source": "ActuNiger",
+        "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeXpHUVFJalg5aFdvUE1HN3NRU3prdjRyUC1BcmpVZVY5NGx1dkdjQjl1OEZHMWVWRXJYYWhlZndyeldIQUplZDdhREdaNVNIVk9Vcm9rcVVDUFNCc091RU9Gc1N4V3ZxcjNRQzdacGtlYmFBa3lRNklkdS0tS3N4b3ZneUduVV9vZVdlZWJsc2k4NUcxMzJreEZMa2Q3LU5OVWhlQ2ZlSjJBYlVzbUtQbmJ3dDJIeGRkWXVjbldhU0FJXzE3N0hYR3RaWC1FcGR3azc5aTNXZl8ybTRWbkRpb0J3?oc=5",
+        "source_system": "Google Actualités — Niger",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11,
+          13.514
+        ]
+      },
+      "properties": {
+        "id": "media_be8e7040f73d7d7b",
+        "date": "2026-12-16",
+        "title": "Niger: ne pas renouer avec Niamey sans exiger la libération de Bazoum, demandent ses avocats à l'UE et à la Cedeao",
+        "location": "Niamey",
+        "region": "Niamey",
+        "country": "Niger",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Niger: ne pas renouer avec Niamey sans exiger la libération de Bazoum, demandent ses avocats à l'UE et à la Cedeao tv5monde",
+        "source": "tv5monde",
+        "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQazcxNk1DQVVkTGlydGJpcGdPaHJ5eWZ6R2U2bFhaV2VhUEV3RmdVNUMzUnJlX29sb203ZHZwRnFMZ01CcEJLX3hKbk5xekxyS24zMlI3OUlwU3JGdGFLNVJiTWVoaXVacDlhYVJWN3hYVDJoLUh6Vm5FSHgxZVl5MktUZEZNaXB0akpuMXk0ZlFLV1FyWHBsSGJ4eWhRVTNkYTY5bTdEbXMyMEt2eHY4QXlpSnQxcTd6VXhVbUowdTFGc0lwai1vcVVYQnJKMDN3MWdNaHFtQk82bEtqaDFPN202cXMzeHZyRmczVQ?oc=5",
+        "source_system": "Google Actualités — Niger",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.454,
+          14.207
+        ]
+      },
+      "properties": {
+        "id": "media_daff4a1c9cd9aa35",
+        "date": "2026-12-16",
+        "title": "Météo à Yobri, Tillabéri heure par heure",
+        "location": "Tillabéri",
+        "region": "Tillabéri Region",
+        "country": "Niger",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Météo à Yobri, Tillabéri heure par heure SpaceRef",
+        "source": "SpaceRef",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GcnJYMzZTNEVPblNHTEF6Tl9oUWhObmI0M0ZIV0NFRHZaWnRlQTlETWhWRGotVV9DWFVFcVVMQmdUOEVkUmJJN25vOXNGM0ZWeGlEWkN3?oc=5",
+        "source_system": "Google Actualités — Niger",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.454,
+          14.207
+        ]
+      },
+      "properties": {
+        "id": "media_993014e6de0f3e30",
+        "date": "2026-12-16",
+        "title": "Météo à Tondibia, Tillabéri heure par heure",
+        "location": "Tillabéri",
+        "region": "Tillabéri Region",
+        "country": "Niger",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Météo à Tondibia, Tillabéri heure par heure SpaceRef",
+        "source": "SpaceRef",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WZVJhNkRpTENPRzBPeG4yenI0dWdjY2NWZ2dEaVkwVGJNWXRXR2R5SlVHTUxPVks3TS1FVHRXX2E3TzJlZ25nT3U0N1ZrdVFMUmxacjlmYnBTQQ?oc=5",
+        "source_system": "Google Actualités — Niger",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.454,
+          14.207
+        ]
+      },
+      "properties": {
+        "id": "media_04b00345269a2a4e",
+        "date": "2026-12-16",
+        "title": "Météo à Pita, Tillabéri heure par heure",
+        "location": "Tillabéri",
+        "region": "Tillabéri Region",
+        "country": "Niger",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Météo à Pita, Tillabéri heure par heure SpaceRef",
+        "source": "SpaceRef",
+        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoX3VkT0ZjX21Od1d2ZWNnSTZmYTBXNXJKLU9CSFgzOVc2OFU3a0wzajY4NGgtY2VHMkJLZWwxaVEzZDc3U1pkR0RXVFZwdVRlX2FoZw?oc=5",
+        "source_system": "Google Actualités — Niger",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.454,
+          14.207
+        ]
+      },
+      "properties": {
+        "id": "media_8f8955a4490634a4",
+        "date": "2026-12-16",
+        "title": "Météo à Déba, Tillabéri heure par heure",
+        "location": "Tillabéri",
+        "region": "Tillabéri Region",
+        "country": "Niger",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Météo à Déba, Tillabéri heure par heure SpaceRef",
+        "source": "SpaceRef",
+        "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hcHFndUpoclFBbzhUeFM0QW5ucGFpdmVvZEk1UlBSTVdDNjhWdGMxTFhTdVotVW1BM01JMGJvb3NOS2dfbVdxajBYeVg4aEZ2V2tLLVZaZExTTlR4dXd1bXpiMUVPWmJaWUNBOFU2eXQtd1NwSFJiSw?oc=5",
+        "source_system": "Google Actualités — Niger",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.454,
+          14.207
+        ]
+      },
+      "properties": {
+        "id": "media_02d9aaa2d8e124b7",
+        "date": "2026-12-16",
+        "title": "Météo à Barwa, Tillabéri heure par heure",
+        "location": "Tillabéri",
+        "region": "Tillabéri Region",
+        "country": "Niger",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Météo à Barwa, Tillabéri heure par heure SpaceRef",
+        "source": "SpaceRef",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtaEMwVHdLazhmNmFyZVVyR3hIVTRxUU5LdE41SnFpZ213bFo5MDJDMlBoN1lpTzYwWGt3OWFpcXl1YzU0d0RfSHM4MDBUUlR5d1REa1F3?oc=5",
+        "source_system": "Google Actualités — Niger",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.979,
+          18.086
+        ]
+      },
+      "properties": {
+        "id": "media_433939dac6f813bb",
+        "date": "2026-12-16",
+        "title": "Mauritanie : Pont de Rosso : Nouakchott et Dakar insistent sur le respect des délais de mise en service",
+        "location": "Nouakchott",
+        "region": "Mauritanie",
+        "country": "Mauritanie",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Mauritanie : Pont de Rosso : Nouakchott et Dakar insistent sur le respect des délais de mise en service Cridem",
+        "source": "Cridem",
+        "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tS29rN1dBa25MaUJ6NHgybjN2ai1YN2VhZmw4Y0c0LUhMRGcwSDVFcnhDbUhSWXE1akhiUkJvb0xEckR2dFVsUGcwVjFaX1dDY2szaXBlTlJtaVJfLXNpbzdR?oc=5",
+        "source_system": "Google Actualités — Mauritanie",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.396,
+          15.92
+        ]
+      },
+      "properties": {
+        "id": "media_ec81a6a54cf01a83",
+        "date": "2026-12-16",
+        "title": "Mali: plusieurs civils tués à Ménaka, le groupe État islamique au Sahel est «de plus en plus fort»",
+        "location": "Ménaka",
+        "region": "Ménaka",
+        "country": "Mali",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "État islamique au Sahel",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Mali: plusieurs civils tués à Ménaka, le groupe État islamique au Sahel est «de plus en plus fort» DAKARACTU.COM",
+        "source": "DAKARACTU.COM",
+        "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWW9QdzdxeTc4T3IwS2Z3by1MbU5BRnl4T2RQYzhrNW93RWtHdXM2TVlNMkFoOEU1a25TRlpRZUE4UVpJSzRtVFJTdlhoUWdUeDd5ektEbEgxOHY4WHhHeWFwdGpXSHR4ZU1VYXQya2hBVVMzSkx5Zmh5Y1NSTnZOQUZqdFlLRkxUNXdSNzRVRlJhMkpHSnczV21kM2JHNVd0Qm1jbmVvelZJTlc1Zlo1ZW9zYUF0dnBLeVdwd1d4cjBSeG11RTJNYmRsbGJ2Zw?oc=5",
+        "source_system": "Google Actualités — Mali",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.409,
+          18.443
+        ]
+      },
+      "properties": {
+        "id": "media_6bb2dcd79b4a48e7",
+        "date": "2026-12-16",
+        "title": "Mali : l'armée annonce de nouvelles frappes près de Sandaré et de Kidal",
+        "location": "Kidal",
+        "region": "Kidal",
+        "country": "Mali",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "FAMa / État malien",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "moyenne",
+        "precision": "centre de localité approximatif",
+        "summary": "L'armée malienne a mené plusieurs opérations contre des groupes terroristes mardi 15 décembre, dans différentes zones du pays. C'est ce qu'annonce l'État-major général des armées dans un communiqué rendu public ce mercredi 16 décembre.",
+        "source": "Malijet",
+        "source_url": "https://malijet.com/actualte_dans_les_regions_du_mali/313289-mali-larmee-annonce-de-nouvelles-frappes-pres-de-sandare.html",
+        "source_system": "Malijet",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "media_922e7516fe23dfc6",
+        "date": "2026-12-16",
+        "title": "Mali : 18 ressortissants chinois enlevés sur des sites miniers libérés par les FAMa",
+        "location": "Burkina Faso — lieu à confirmer",
+        "region": "Burkina Faso",
+        "country": "Burkina Faso",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "FAMa / État malien",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "Les Forces armées maliennes ( FAMA) ont annoncé la libération de 18 ressortissants chinois enlevés sur des sites miniers dans les localités de Béréko et de Zambala. L'opération spéciale ayant permis leur libération s'est déroulée le dimanche 13 décembre 2026, deux jours après leur enlèvement par des groupes armés terroristes (GAT). Selon le comman…",
+        "source": "LeFaso.net",
+        "source_url": "https://lefaso.net/Mali-18-ressortissants-chinois-enleves-sur-des-sites-miniers-liberes-par-les",
+        "source_system": "LeFaso.net",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "media_cac8c957a528e8e1",
+        "date": "2026-12-16",
+        "title": "MALI: Nin y'a dɔgɔkun fila ye JNIM jatigɛwale jɛkulu ye daga sigi Tonka dugu kan.",
+        "location": "Mali — lieu à confirmer",
+        "region": "Mali",
+        "country": "Mali",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "JNIM / GSIM",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "MALI: Nin y'a dɔgɔkun fila ye JNIM jatigɛwale jɛkulu ye daga sigi Tonka dugu kan. RFI",
+        "source": "RFI",
+        "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQUJrQU00QVZzUjZtZkxUYlpfem9jbUdUTHhHb2xyVnc3NGxKQWdxT1M1cXhJRTUxNUZ1b1V3RXlKUWx4YWhJVHVpY25lZ1M1YjR2QWh0UXdYWHlCOUh5QTBqT21ZUWtHb1pocXRsZzF6bnQtTmozWTBLclZLbi1Oa2tnTXdPeXpjNU5naERSV0tjdHh2UGRMRVgzT3JUd2pWMURQa0ZCTjlYLU01SXdRT2pqcGpUaUpmTDVOeG9fTEZMaFdmU0V6RngxOEZSZlJDNUkyTEIwRQ?oc=5",
+        "source_system": "Google Actualités — Mali",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "media_01b98db3d42bb7be",
+        "date": "2026-12-16",
+        "title": "Les FAMa et l’Africa Corps frappent des groupes terroristes dans cinq régions du pays",
+        "location": "Mali — lieu à confirmer",
+        "region": "Mali",
+        "country": "Mali",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "FAMa / État malien",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "Les FAMa et l’Africa Corps frappent des groupes terroristes dans cinq régions du pays maliweb",
+        "source": "maliweb",
+        "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPekhVS0d0dEQzNjFBTWt6RlhETVRORk9BT0s0UjFYbHBQeXRzWk5NNlJPUk95U0JyUHNLZXVMTjJrUEF5YXA0dzJhSXlkYkZTQm54MGJZN3NtLU1tWkpMMGlBU1pMMmoyZ25tYU43aE9Ld0ZFVExaWlMtM1pveU8xY25yRzVWVXJUa2FSb3ZFWE5IYmtXVlBOU2tENDRJQzVlbkJYQ2tXajJ6Skk2MGQtSDQ3aVlEQ2c?oc=5",
+        "source_system": "Google Actualités — Mali",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.979,
+          18.086
+        ]
+      },
+      "properties": {
+        "id": "media_e49e492a0c3372df",
+        "date": "2026-12-16",
+        "title": "Inter Nouakchott : calendrier et résultats 2025/26",
+        "location": "Nouakchott",
+        "region": "Mauritanie",
+        "country": "Mauritanie",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Inter Nouakchott : calendrier et résultats 2025/26 Footboom",
+        "source": "Footboom",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qWS1xd0tnZUdxVHFXQTBkQzg3blNPM0Z0cjlWbkpMbU9ldTB2dEppR0tzTjNtRkw1bnhldjN6dW5yTWEtX2stLUFUZHpibm5WZlBGWVdtVlR0WC1rR3RFWUJWZE1haVNJLXh0Z21BenZYbV9na1E?oc=5",
+        "source_system": "Google Actualités — Mauritanie",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.11,
+          13.514
+        ]
+      },
+      "properties": {
+        "id": "media_cbb76c76a405e323",
+        "date": "2026-12-16",
+        "title": "Festival international « Chant des Linguère » : le leadership féminin africain à l’honneur à Niamey avec une première édition du 14 au 17 janvier 2027",
+        "location": "Niamey",
+        "region": "Niamey",
+        "country": "Niger",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Festival international « Chant des Linguère » : le leadership féminin africain à l’honneur à Niamey avec une première édition du 14 au 17 janvier 2027 ActuNiger",
+        "source": "ActuNiger",
+        "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYTkzYTg1dDdRTVpnVDhNRnVhOVlscE9LcEhMaXFhTEtRcGdRRjNIdkQ0TlM0Y3pvUUVqb25yanRXdnVNZ3gybmJUSmhQNURHVHBtTThvLXU5WUk2SktXYVNvVjJ0Tm1vTmMtb3FvM0xtZUk1Slo1RTZVWFQ4MEU5LWJ4MlZiOEJ1eGxmZGdIUjNmWkl6eVdTN1pNNUNDREJkX0tjN3N4QXRLRmxhUzl5d19HRjZnZVc2VlpWU09MaEVPUTRUWmtlMzJVY2ZGelNsWTl6cm1nTXlPMVhsUG4ydm11NXVRNDRXMUZXYlk2WU10cGtjUGMyQWNDOVdLMVdNanNuSHRyaEFSNG9JeTlJ?oc=5",
+        "source_system": "Google Actualités — Niger",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "media_ef8fbe76aadc1905",
+        "date": "2026-12-16",
+        "title": "Décès de Gombila Odile KABORE : Remerciements",
+        "location": "Burkina Faso — lieu à confirmer",
+        "region": "Burkina Faso",
+        "country": "Burkina Faso",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "« J'ai combattu le bon combat, j'ai achevé la course, j'ai gardé la foi. » 2 Timothée 4 :7 Sa Majesté le Naaba BOULGA de Dagnongo, L'ensemble de ses notables, Les grandes familles TIEMTORE, ILBOUDO, BOUGMA, KABORE, CONGO, OUANGA, OUANGRAOUA et alliées KAFANDO, TAPSOBA, KABORE, COMPAORE, CONVELBO, NONGUIERMA, ZONGO, ROUAMBA, ZOETYANDE, DAKISSAGA, O…",
+        "source": "LeFaso.net",
+        "source_url": "https://lefaso.net/Deces-de-Gombila-Odile-KABORE-Remerciements",
+        "source_system": "LeFaso.net",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.979,
+          18.086
+        ]
+      },
+      "properties": {
+        "id": "media_b51ff6f155512f2e",
+        "date": "2026-12-16",
+        "title": "De N’Djamena à Nouakchott : le nouveau pivot sécuritaire de l’Union européenne face à l’AES",
+        "location": "Nouakchott",
+        "region": "Mauritanie",
+        "country": "Mauritanie",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "De N’Djamena à Nouakchott : le nouveau pivot sécuritaire de l’Union européenne face à l’AES Alwihda Info",
+        "source": "Alwihda Info",
+        "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOblhXVDNpaHNTa0poVWh3U0FJQUF4Tkt3T0dTdlRjTkI4bmRXUjdKRjF4eEZiWTFLNW1OMDJKZm9mYUJOS2psRVdJYXBEcmctVUFHS09zZngzbnk5VHVUMnRqcXpqT196dnppdWdFYXlYaUJ2TXpSWlptTndFeGdRSzRqMkxoLXJTMkdtNHBFa0hxSTNZeU85Q2dEUGRaS0VOOXhfa29KUzlWZzdnWjBaRndGaWpOQQ?oc=5",
+        "source_system": "Google Actualités — Mauritanie",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "media_bf84d46fa02f934e",
+        "date": "2026-12-16",
+        "title": "Burkina Faso: les habitants de la commune de Tougouri inquiets au lendemain d'une attaque terroriste",
+        "location": "Burkina Faso — lieu à confirmer",
+        "region": "Burkina Faso",
+        "country": "Burkina Faso",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "Burkina Faso: les habitants de la commune de Tougouri inquiets au lendemain d'une attaque terroriste RFI",
+        "source": "RFI",
+        "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZlVSOTByXzZKTWw2SVBGZmpIYnp3U044UkZQeG9tYXZBWE56em1fSTJta2RtWUliRnd2ZndpdVA2ajQ1MWd3VFJDSDVqLUgxOG5kdVdqN0QxbjB4d2dxamVkN3g4cVVxQ3k0WG5RSFpQcGVPVWNiWm5mMEdscHB6eGd1c01oYVhYVzdiSWZzYXNKYjBQSDhxb21NejR2NUNXTHZKcmlfVUlxYi1KVjJNZHE5eVoyUWtXc3hZdU9LVnVVdlpONUc1U1VKRkt4WlM2a2d6SA?oc=5",
+        "source_system": "Google Actualités — Burkina Faso",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "media_9b6366ce11287935",
+        "date": "2026-12-16",
+        "title": "Au Sahel, les combats s’intensifient entre la branche d’Al-Qaida et celle de l’État islamique",
+        "location": "Burkina Faso — lieu à confirmer",
+        "region": "Burkina Faso",
+        "country": "Burkina Faso",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "Au Sahel, les combats s’intensifient entre la branche d’Al-Qaida et celle de l’État islamique Courrier international",
+        "source": "Courrier international",
+        "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQRnRFSjRob1lETzlnYXBNWXR6VGszLVJLSmxkQmg2U1E0SUpJVnlISEZJYjNUVloyUTl0c1BTVzctOWdNQW9BNWl3OWozLWtnaDdCWG9NbFBESlN4ZHhJaDFsaTI0YjhTZU5CcWQ5YmljbER1MGdPTFJYRFVWWmtBaUFEU2NQYUEyZENKNGhHbmdPRTF6b3JEOGxaZVN1aVFLVWg4cmEtRzZ6UzFsenlac0ExX21IMGhjcmtRSWVxc3dXZV9DM3Q2QW5NNWpjeldNM0Etc1czTVR1MlQ1YlFiWEFVN2VZZzNrSkJUci1IUXQxS2U5?oc=5",
+        "source_system": "Google Actualités — Burkina Faso",
+        "language": "fr",
+        "as_of": "2026-12-16"
+      }
+    },
     {
       "type": "Feature",
       "geometry": null,
@@ -304,7 +1062,7 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
-        "id": "media_12448745ff20f9f9",
+        "id": "media_24cd63ab572bb160",
         "date": "2026-12-15",
         "title": "Sahel : l’Ue annonce une nouvelle initiative de sécurité et de défense avec la Mauritanie et le Tchad",
         "location": "Mauritanie — lieu à confirmer",
@@ -319,8 +1077,39 @@
         "precision": "non géolocalisé",
         "summary": "Sahel : l’Ue annonce une nouvelle initiative de sécurité et de défense avec la Mauritanie et le Tchad Cridem",
         "source": "Cridem",
-        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CZTRzcWg1WTZrQUs2RFlUN2NWOEI3LVF6ckRNY2R5c2N3dEJDejczcnNpNTM3VjdUcGlZZmVJNW9uM2pvYVlOeHJWTTdFVGd5c3d2dHhlZw?oc=5",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LRWxDbjVtX0Fva3BRX05paHloX0pGZDdzMjJ5N0FPYjVRQnBTdXo2cmRpUlJWRk95WHFnNXBPQXlfU1Z6ejFnQmhOQi1zVkhULVBacUhWcS04Qy0ybWlHMw?oc=5",
         "source_system": "Google Actualités — Mauritanie",
+        "language": "fr",
+        "as_of": "2026-12-15"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.534,
+          12.366
+        ]
+      },
+      "properties": {
+        "id": "media_142f6659850c3ac8",
+        "date": "2026-12-15",
+        "title": "Ouagadougou : Le MALIT organise la 4e Nuit de la veille citoyenne autour de la cohésion sociale",
+        "location": "Ouagadougou",
+        "region": "Centre",
+        "country": "Burkina Faso",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Ouagadougou : Le MALIT organise la 4e Nuit de la veille citoyenne autour de la cohésion sociale Burkina24.com",
+        "source": "Burkina24.com",
+        "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYUJuT3FuNzNkOUREdEdPWUJRQTRxQ01GY0FiYnYxZG1uWTY4M3Zmd3NISjRXQkhqRE40UjZ2NXVDaDFQWWpsaklPTE9PSHIyVTAzSFBBWGYzQlA0bkF1NFkzclg4cWJra0lBQjdQRkhNZU4yWGVLS2FRNk5uRVAxQm4tRFhmXzliSk0wbE5vSWw2VWxmZ19QRlZ6UnphZ2UyS0psTlMxeGhYSGM2MWlXRkhFWHZkeFZFSnhVQVpDZXhyVFdzTUE?oc=5",
+        "source_system": "Google Actualités — Burkina Faso",
         "language": "fr",
         "as_of": "2026-12-15"
       }
@@ -382,37 +1171,6 @@
         "summary": "Niger : la FENIFOOT lance à Niamey une formation des formateurs sur le Grassroots du football féminin Journal du Niger",
         "source": "Journal du Niger",
         "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUV3eUFmbEZJV3RES244QVI0RGQ5M2hnQU1zNEFuMml1VUxTbmctVWM4bmM0SmlHX1hIaFFSeFc0a2MtS0p5Qzg3b25YazhiakswREFPcXRxNVdiMXV4aXVWUmJJMXNxcUpRZ29OZTZJcVY1OWlaMnEyWE00d0VDa0hGMXVtdGZxTEVwaUFET2l3dUU0Nm5SbnFIMXExWHVWZUJxNQ?oc=5",
-        "source_system": "Google Actualités — Niger",
-        "language": "fr",
-        "as_of": "2026-12-15"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.11,
-          13.514
-        ]
-      },
-      "properties": {
-        "id": "media_8f9a44c3a9c73c57",
-        "date": "2026-12-15",
-        "title": "Niamey: la Cour des comptes lance un séminaire de six jours sur le coaching mental et le leadership",
-        "location": "Niamey",
-        "region": "Niamey",
-        "country": "Niger",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Niamey: la Cour des comptes lance un séminaire de six jours sur le coaching mental et le leadership Journal du Niger",
-        "source": "Journal du Niger",
-        "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcng3aHJyWU13MkZvYXhmVV9aUDdZWkotZlRXZEtBeU0wYk9tbVkwOGxNZHkwekRZTF9HZ2pxVk9HVndkT05EQkZsTnpKTmZMRWRHYkR3RFFVektVRGg1NkdaX0FmQ3RNaU5xandGb3hfNnZZU2Q1aklzMTJhSkc5OFNwSGZlSlc2MWl0clJQOFFVSHh6MzRfM3VMbTNxSzQ?oc=5",
         "source_system": "Google Actualités — Niger",
         "language": "fr",
         "as_of": "2026-12-15"
@@ -565,7 +1323,7 @@
         ]
       },
       "properties": {
-        "id": "media_cd73a7c431ede3cf",
+        "id": "media_d8211907c7a032fc",
         "date": "2026-12-15",
         "title": "Mali : des commerçants attaqués sur l'axe Taguirette-Ménaka",
         "location": "Ménaka",
@@ -576,12 +1334,12 @@
         "category": "sécurité",
         "actor": "À vérifier",
         "status": "Signal médiatique — vérification requise",
-        "confidence": "moyenne",
+        "confidence": "faible",
         "precision": "centre de localité approximatif",
-        "summary": "Des hommes armés non identifiés ont attaqué dimanche 13 décembre, sur l'axe Taguirette-Ménaka, des commerçants et des voyageurs qui revenaient de la foire hebdomadaire de Taguirette. L'attaque a fait plusieurs morts et blessés, selon des sources locales.Les malfaiteurs ont dérobé une quantité consid...",
-        "source": "Malijet",
-        "source_url": "https://malijet.com/les_faits_divers_au_mali/313272-mali-des-commercants-attaques-sur-laxe-taguirette-menaka.html",
-        "source_system": "Malijet",
+        "summary": "Mali : des commerçants attaqués sur l'axe Taguirette-Ménaka https://malijet.com/",
+        "source": "https://malijet.com/",
+        "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVBFRUFuSG5Ud2JGenBSaXZzci1mNUVRRGRhVlFsci1UR3NJelhLY3NBWUNoT1RXQlpZeDQzZE5OZ2xlaTRSaTl4bExyTkxuTTJPcmNCOTBBMUlpYUU0MjQ5ZmpTNENZcDVDRTF4akNxeVpKUG1qVmNlZ0xxQkpRcndWT1Z1OVVlYmRFRWtnWEpDZUhtUWJoT2VSN0hMcTJsR2NrVUwyX3d3UjV0cTllcng4dw?oc=5",
+        "source_system": "Google Actualités — Mali",
         "language": "fr",
         "as_of": "2026-12-15"
       }
@@ -1025,6 +1783,31 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id": "media_93bb418261497b3b",
+        "date": "2026-12-14",
+        "title": "Ouganda: attaqué par plusieurs joueurs, un arbitre se défend avec un stylo ( vidéo)",
+        "location": "Burkina Faso — lieu à confirmer",
+        "region": "Burkina Faso",
+        "country": "Burkina Faso",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "Ouganda: attaqué par plusieurs joueurs, un arbitre se défend avec un stylo ( vidéo) AfrikMag",
+        "source": "AfrikMag",
+        "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmV6cHZFX2ZYQTRXRG1RcFZrVzVMZjNRd0wtRDljNlZ5U3NfR2RsU3l4MF96c1pEajE5elZDNHhmaDFoN2Vzeko2RTB1aWthM0lJNEVjeDVtbVVtdjNNNXEwdEZscUtpOE9KRTZsNWRVZjhtNnJHX1k3ZVowTnhGaENsQUI2XzMzd2hLV09acHM5OGRIT2loTlhJUFBQTmhPcHc?oc=5",
+        "source_system": "Google Actualités — Burkina Faso",
+        "language": "fr",
+        "as_of": "2026-12-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id": "media_76bc9753cf36d04b",
         "date": "2026-12-14",
         "title": "Nigeria : la police conteste le récit d’une attaque contre Atiku Abubakar",
@@ -1097,68 +1880,6 @@
         "summary": "Niger : Abbas Araghchi à Niamey pour des consultations avec les pays du Sahel Libnanews",
         "source": "Libnanews",
         "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ3pkM2Q2RlRveVBPRnhiNDhoY1hGU3lhNngxTlZYdTBJNVRzQnZETGV3QnVEZjRnejFBUjRxRHpCRk5GTG53NEhxaWdaYkVkN0N5X1hLdmdqN1A0UW4yQ000eVplR3cwTmVERzRVcVF6V3Z6YjdCSlRCNC1NcWlfQkppY2J5ckt6M0YyTzlDRGVkemhBQ3lOWUlydnlZamc?oc=5",
-        "source_system": "Google Actualités — Niger",
-        "language": "fr",
-        "as_of": "2026-12-14"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.454,
-          14.207
-        ]
-      },
-      "properties": {
-        "id": "media_0f8e5f8fde1b4c40",
-        "date": "2026-12-14",
-        "title": "Météo à Kouara Tégui, Tillabéri heure par heure",
-        "location": "Tillabéri",
-        "region": "Tillabéri Region",
-        "country": "Niger",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Météo à Kouara Tégui, Tillabéri heure par heure SpaceRef",
-        "source": "SpaceRef",
-        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3drQkt6YUJid3JuMmFZUW0tNUxHOXVJVHFDbzNwTHhkNVJacnFxa0dVd09PRTF2LVEwcHJiUW1qUUVqZE0wZE1vLWplUTBKZXBRSkppblNXWFluTm03LXBrcHhDVEVLR0NfMV9URmswZzQxY0luVTVuZnBLT2NqbUxmOTZfZw?oc=5",
-        "source_system": "Google Actualités — Niger",
-        "language": "fr",
-        "as_of": "2026-12-14"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.454,
-          14.207
-        ]
-      },
-      "properties": {
-        "id": "media_054d49d7be1a0161",
-        "date": "2026-12-14",
-        "title": "Météo à Boulaba, Tillabéri heure par heure",
-        "location": "Tillabéri",
-        "region": "Tillabéri Region",
-        "country": "Niger",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Météo à Boulaba, Tillabéri heure par heure SpaceRef",
-        "source": "SpaceRef",
-        "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QdXNqbnh6OHdYNHhwTVR6OE4zY0hXc2ZoSnBBR3kycFpud3JMX1hmVmtRVnBCZmMyTTlKcHdQbjFYUDVqamM5Q0ViVjhCQmx1Y1hmZzNNOFc?oc=5",
         "source_system": "Google Actualités — Niger",
         "language": "fr",
         "as_of": "2026-12-14"
@@ -1280,6 +2001,31 @@
       "type": "Feature",
       "geometry": null,
       "properties": {
+        "id": "media_9d53752da849e851",
+        "date": "2026-12-14",
+        "title": "Mali : les FAMa reçoivent un nouveau lot d'équipements militaires",
+        "location": "Mali — lieu à confirmer",
+        "region": "Mali",
+        "country": "Mali",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "FAMa / État malien",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "Mali : les FAMa reçoivent un nouveau lot d'équipements militaires https://malijet.com/",
+        "source": "https://malijet.com/",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZUlhdDk2NzZ3NldUTlVOb19UNUJZLVB1WVRvQllzT3NTWmZnVTYzS21rOFRsNnNPM2QwYUhodlBRdzQ3SnIyUkFXb1Z2Tk4zTzJ5UFpfczVnVURyd1RjY1R3YTBqWHMwQ0JSM0hBOWlmQzZoaXlWc043c1hYYjNnMC15YUszSTduU0xTV1ZJbG44TGx0NlA5ZEpmbmpaWVM0UTZOMGNadEw1UQ?oc=5",
+        "source_system": "Google Actualités — Mali",
+        "language": "fr",
+        "as_of": "2026-12-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
         "id": "media_bc6d53df31a717b8",
         "date": "2026-12-14",
         "title": "Mali : l'armée annonce plusieurs frappes et au moins neuf terroristes neutralisés",
@@ -1321,6 +2067,31 @@
         "summary": "Mali : Le Président Goïta renforce les capacités des FAMa avec de nouveaux équipements Aconews",
         "source": "Aconews",
         "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYngyTklOMWxFYU5qU2xjZm9aWWZLMERWdVh6OVY3dlc1QnVtcWZpTGRQd0RQN1FFMTlGdmZUY01JaXZEMW9PRDFvZkQ0bmxMVUhtdW9jMjcyNUdlY1RyWmxHZFdxYzhjRjdXZzFpd1UzeUpPT2dnRFpfS1phR2wwaE81LTFRZ0dPVkZkeDVzSkJNUWt6Q21vd2ZpVXUwN0lrMy1XOWRQUV8?oc=5",
+        "source_system": "Google Actualités — Mali",
+        "language": "fr",
+        "as_of": "2026-12-14"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "media_96859042889089de",
+        "date": "2026-12-14",
+        "title": "Mali : Assimi Goïta remet des équipements militaires et des étendards à sept nouvelles unités des FAMa",
+        "location": "Mali — lieu à confirmer",
+        "region": "Mali",
+        "country": "Mali",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "FAMa / État malien",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "Mali : Assimi Goïta remet des équipements militaires et des étendards à sept nouvelles unités des FAMa leFaso.net - L'actualité au Burkina Faso",
+        "source": "leFaso.net - L'actualité au Burkina Faso",
+        "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcGNEaVBJY3g4N3dfOHkzOEpwLWF3bW9waThqNVNQYTgyS0VMMVJfdngwS2N1U0JydE52aFVTcjR3UkFuNzZfanY4bTQ3aVd0T2RFTXc2LTFyNzhFLW9DVGlLcGJONkxjNk9oWXg5SGhBalY5ejRnLTVYREl5SFVDcFlJNGI1U1BWdGRFTUs2Y0RhMV9EMjM1MA?oc=5",
         "source_system": "Google Actualités — Mali",
         "language": "fr",
         "as_of": "2026-12-14"
@@ -1927,8 +2698,8 @@
         "status": "Signal médiatique — vérification requise",
         "confidence": "faible",
         "precision": "centre de localité approximatif",
-        "summary": "Mali : les FAMa frappent plusieurs positions terroristes à Léré, Kolondiéba et Tombouctou Maliweb",
-        "source": "Maliweb",
+        "summary": "Mali : les FAMa frappent plusieurs positions terroristes à Léré, Kolondiéba et Tombouctou maliweb",
+        "source": "maliweb",
         "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY296aHcwU0FHdUF4bE5SVzNXSDd1c1NDMkpBQjJxUG5LSk9OcUJySFl4VFljbmdHTk5ENExzM0x0UVFrV2FPcjNlMDBpa3BPNllKQ3pMaERTOHBqenU0QUgyZGYyYlBBZV9TODU5dW1odDdBUWVyWmliMS1ydXdhbV9NZDZ6bHc1c3F6dTRlYUNUd19Ib0xtSkpRZ0M1Tmt4V1VuaDRhSzFRc1NDcHc?oc=5",
         "source_system": "Google Actualités — Mali",
         "language": "fr",
@@ -2077,6 +2848,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -7.975,
+          12.609
+        ]
+      },
+      "properties": {
+        "id": "media_4062cdfc9c2b02ab",
+        "date": "2026-12-13",
+        "title": "Bamako : plus de 1 000 citernes entrent sous escorte FAMa, vendredi 17",
+        "location": "Bamako",
+        "region": "Bamako",
+        "country": "Mali",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "FAMa / État malien",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Bamako : plus de 1 000 citernes entrent sous escorte FAMa, vendredi 17 Mali Actu",
+        "source": "Mali Actu",
+        "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdnRhUE5KY19UalVEcWF6THlidFFOLW1IM01SeXl2bFltWjdBRFkyUGpUQ0F5amMzOHJUUkJ0d0xlNlo3Yk9IeE9aSHRLeXYwSWdBYjEzTl9SOU5HSnhfQ1pKN05nZHJGUjBGN3g0UUlaU2hFclAwZlcwMkJWWHVWM0xpX0l6OUE1cUQ4LWxSQjFrLWNKYnJ6amFpVVlmdXBHa3VqTzZCdTdBMWhM0gGsAUFVX3lxTE92dGFQTkpjX1RqVURxYXpMeWJ0UU4tbUgzTVJ5eXZsWW1aN0FEWTJQalRDQXlqYzM4clRSQnR3TGU2WjdiT0h4T1pIdEt5djBJZ0FiMTNOX1I5TkdKeF9DWko3TmdkckZSMEY3eDRRSVpTaEVyUDBmVzAyQlZYdVYzTGlfSXo5QTVxRDgtbFJCMWstY0picnpqYWlVWWZ1cEdrdWpPNkJ1N0ExaEw?oc=5",
+        "source_system": "Google Actualités — Mali",
+        "language": "fr",
+        "as_of": "2026-12-13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.11,
           13.514
         ]
@@ -2148,6 +2950,68 @@
         "summary": "Ukraine : une attaque à la voiture piégée tue 4 militaires ukrainiens France 24",
         "source": "France 24",
         "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMU9xN3NOVmtXSF9PY0RydjN2cUkyQkhIU0hUZlVsOXVZa0c4MEI2ZllaandMd1ZVa1NUTXZta1hGTnBvNnM1TDlZWGxfaV94MEZJbkdnSUROSWJBUnlOYTNkamg5d3ZSMTlmdHphb2dKWjNGSHZPYmRKYjZwMlhXSnFFZVU3dS1WWkN6Q0g1bXRfaUYxZ19IY2QyNzhxbE9jTzROTUhGYUxUVlpoT2RpYzRBVVhqUUd2Qlk4NGN4WWNzeVc5RURXQ2hR?oc=5",
+        "source_system": "Google Actualités — Burkina Faso",
+        "language": "fr",
+        "as_of": "2026-12-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.194,
+          13.049
+        ]
+      },
+      "properties": {
+        "id": "media_51f768811052d188",
+        "date": "2026-12-12",
+        "title": "Sabre national 2026 : à Gaya, Dosso mobilise ses champions pour la conquête du trophée",
+        "location": "Dosso",
+        "region": "Dosso Region",
+        "country": "Niger",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Sabre national 2026 : à Gaya, Dosso mobilise ses champions pour la conquête du trophée Journal du Niger",
+        "source": "Journal du Niger",
+        "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVENJZzNadVFlekFfYmxyZmp1aFZCbk1KdE1JUGpOVW5rSDJJSGhxcGJDSjRWb1ltLUdsMzQ1UlF3NXB1UGpPaWJUOVFoSVgwVkZXMndHWHZsRU5jdkxGdDJOZ3lqWFB0b0lFUnk2aHUyQlR0SUltQWRmQWZ2SGR1QUNSUkhHWlVTWUFINWxKY2ZjamVy?oc=5",
+        "source_system": "Google Actualités — Niger",
+        "language": "fr",
+        "as_of": "2026-12-12"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.534,
+          12.366
+        ]
+      },
+      "properties": {
+        "id": "media_6b4fffd8c117f90d",
+        "date": "2026-12-12",
+        "title": "SAHEL – Le Burkina Faso célèbre sa fête nationale par un imposant défilé militaire à Ouagadougou",
+        "location": "Ouagadougou",
+        "region": "Centre",
+        "country": "Burkina Faso",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "SAHEL – Le Burkina Faso célèbre sa fête nationale par un imposant défilé militaire à Ouagadougou 2424.mg",
+        "source": "2424.mg",
+        "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbjgyR1NsN0VqZ1dvd052eThZbjBXRk5GT2F1UnFBV05kSUxHb25wWEM4MFlBUll4cjNuOE5rREE4WmJYczdDTGZvZjA2eFRUUk5INldHOHQ5bzJFV05kUnFoVnNkWnhjMDRQMDhrUnBwUTM5ZlRBVEhSc1Z0LTM1TEtWbHE0a0wxU3NZbjk0bG85cTR2QklNSk50em94TkNYT1lYdmNraE1qZ2l0dU14OTh0b0c?oc=5",
         "source_system": "Google Actualités — Burkina Faso",
         "language": "fr",
         "as_of": "2026-12-12"
@@ -2518,41 +3382,10 @@
         "status": "Signal médiatique — vérification requise",
         "confidence": "faible",
         "precision": "non géolocalisé",
-        "summary": "Opération Dougoukoloko : Les FAMa neutralisent au moins dix combattants dans trois régions du Mali Maliweb",
-        "source": "Maliweb",
+        "summary": "Opération Dougoukoloko : Les FAMa neutralisent au moins dix combattants dans trois régions du Mali maliweb",
+        "source": "maliweb",
         "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZDZpbHNSZnBJcEp3dzFmNE9mTWFORjBLVHl2ajdOQm9Ca0N0OUIxa2d2c1Y5dlZ0cVZhbzB3M0h0Rmd2eEFWeEJoNGxFbFRRcW1ybWhTa3c2T3BZU1l6S05SdGhJQnp3d1hCbzY5cDNiNnF5VEh2czdCLUtCSzFVVDRBZmxmMGpBYXVkb0cxU25kOVFZZnlSbjRkdGVwUUhSdjRsV09jc3lzUGRlWjdLWExXQmlodzZv?oc=5",
         "source_system": "Google Actualités — Mali",
-        "language": "fr",
-        "as_of": "2026-12-11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.454,
-          14.207
-        ]
-      },
-      "properties": {
-        "id": "media_4b29bb74c9050200",
-        "date": "2026-12-11",
-        "title": "Niger : le projet aurifère nigéro-turc de Tillabéri entre en production industrielle",
-        "location": "Tillabéri",
-        "region": "Tillabéri Region",
-        "country": "Niger",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Niger : le projet aurifère nigéro-turc de Tillabéri entre en production industrielle Aïr Info",
-        "source": "Aïr Info",
-        "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNakNqYV9RcjdlM1QzalhackF1MnpUN3pqb0lvM2I4UmpVNkloRnZtNW04aUxHaUN6NU95YUFlWnpkUW9aekJaczdaZ2RVMXZuWDV3ZkJIQ3ZUUVpuLXJUUzFFM2hqN09pTmhGQngtSjZkdU8xeE5sSHdqUjNKaVJQaUpCczhsNkRyRnlGb2hSMnVES3luWEVaS2o2MlV5Z1paVWo0Sm9aN0h4b0lSbnYtemxKUm95bENTWXlrcw?oc=5",
-        "source_system": "Google Actualités — Niger",
         "language": "fr",
         "as_of": "2026-12-11"
       }
@@ -2614,37 +3447,6 @@
         "summary": "Météo à Bagoua, Tillabéri heure par heure SpaceRef",
         "source": "SpaceRef",
         "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqUkhuZUx0c25fcmRhSmR6eU9uSFNRYlU0cE5UeUdGc3JoSjJodWV5M19GbTM1Vm1pTXFiVjlNZjVlWE55cENrLTBCbEQyQnRRMUdaQ2xCUQ?oc=5",
-        "source_system": "Google Actualités — Niger",
-        "language": "fr",
-        "as_of": "2026-12-11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          2.11,
-          13.514
-        ]
-      },
-      "properties": {
-        "id": "media_0ed7cceb2fa62027",
-        "date": "2026-12-11",
-        "title": "Mobilisation générale au Niger : la COMOG consulte les centrales syndicales à Niamey",
-        "location": "Niamey",
-        "region": "Niamey",
-        "country": "Niger",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Mobilisation générale au Niger : la COMOG consulte les centrales syndicales à Niamey Nigerdiaspora",
-        "source": "Nigerdiaspora",
-        "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQng3UmMyN2xVUHFzenFuYXVzaU11dXQtcnlfX1FEZGlTSzNGNzdHT1g2c1ZTTHhVd2FHcl8tdE5aSUZrYW5LRWZGeVdfMmJKajJ1d0xobmRXVExhTERsMFZaV0VOZDQ2Z2tjZjg5cFVmemM5MHNyc0VDQ3p3RzV4aEFobGhnam04RXdKWWQwYVl2ZHFNaV9VRVA1M1M0b3RuRkdVNWtWcmQ1V0FXSVR1NHA1eU1WNjhKZVE?oc=5",
         "source_system": "Google Actualités — Niger",
         "language": "fr",
         "as_of": "2026-12-11"
@@ -2723,41 +3525,10 @@
         "status": "Signal médiatique — vérification requise",
         "confidence": "faible",
         "precision": "non géolocalisé",
-        "summary": "Les rebelles de Kabila demandent au Burundi de rester en dehors du conflit en RD du Congo Maliweb",
-        "source": "Maliweb",
+        "summary": "Les rebelles de Kabila demandent au Burundi de rester en dehors du conflit en RD du Congo maliweb",
+        "source": "maliweb",
         "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSnNDZ05lektvLTNtUndZZG5OeHRWMG55M2txYXl5NExXSUNSZEQ3T0pyN3Rka1BzSkFmcXdqMEt2WGlCVjJ2R0h1SXowcXU0c29DN1BBM3JESkVRa3ZYUVg1SXBPdHFFOEhUNjUxZUl3WWtCM20ybzhnZE05cnBxV3cwd3NxOTg0N2xibjNXdm5kR3M0YVBBbnN1NGhfTGRDc29WN0NqTHMwLVhWRnFtVzhXQUoyazhk?oc=5",
         "source_system": "Google Actualités — Mali",
-        "language": "fr",
-        "as_of": "2026-12-11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -15.979,
-          18.086
-        ]
-      },
-      "properties": {
-        "id": "media_010fe8e98112743f",
-        "date": "2026-12-11",
-        "title": "Les dispositions juridiques nécessaires à l'officialisation de la langue arabe évoquées lors d'un colloque scientifique à Nouakchott",
-        "location": "Nouakchott",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Les dispositions juridiques nécessaires à l'officialisation de la langue arabe évoquées lors d'un colloque scientifique à Nouakchott Saharamedias Fr",
-        "source": "Saharamedias Fr",
-        "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLXpVTVdpV3NXWXRTSWctLXVKVFhRX09wUDNYeTVsd2lWbmMyeW9FMUZEMGRTWV9iVkdBcXJNSGhieWtMLVUwQm10LUxleHBSblNqNDRVQjA4Y3A0SlBJclZfc0VFUGRFUjlub0h1OU5jbGE1TElIUGhRM3IzQU9mUXpWSmY0clBzZXpaQzBzcEFhWnA0Q2NsQzlvWEthRGkwaDFicEMycS1RVm9vQzRCeVZxVEhvd3VSTmxUMEppR3dQOXVzbDQwd2dWdHB6MXV0TUVRZWF1TmhZOGViN2JtS2M1YUxFaXU1dHc3aUFiSko?oc=5",
-        "source_system": "Google Actualités — Mauritanie",
         "language": "fr",
         "as_of": "2026-12-11"
       }
@@ -2872,9 +3643,40 @@
         "status": "Signal médiatique — vérification requise",
         "confidence": "faible",
         "precision": "centre de localité approximatif",
-        "summary": "Burkina Faso : Une grande parade militaire annoncée à Ouagadougou pour le 11-Décembre 2026 Burkina24.com",
-        "source": "Burkina24.com",
+        "summary": "Burkina Faso : Une grande parade militaire annoncée à Ouagadougou pour le 11-Décembre 2026 Burkina24",
+        "source": "Burkina24",
         "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbDNkU0tFQXFVOUVhb0FscW5GQU9EWm5rYlZOSlFZUXpLZHVSR3VnelpscDlUdVA3VlowZVZqYm5hdWFVQmx2TWZNZ0E2NzNHX2xxWjg2YXh2cm1vaFp1SjRHeVpNSzd0VDJNY1R0Rm5sUzZySHZ1Vm8yS3BSaDhTNXp0WWxpVHNXSC1Gc19mdWZadkpuaEZJZUZ1YXNhYmltWG03TEt4SFNNVkZ0UWJpbGpJSnQ1SmR0czBEQ1FfRQ?oc=5",
+        "source_system": "Google Actualités — Burkina Faso",
+        "language": "fr",
+        "as_of": "2026-12-11"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.534,
+          12.366
+        ]
+      },
+      "properties": {
+        "id": "media_497b921c9e8e8d44",
+        "date": "2026-12-11",
+        "title": "Burkina Faso : Le 66ᵉ anniversaire de l’indépendance célébré en grande pompe avec une impressionnante parade militaire et paramilitaire à Ouagadougou",
+        "location": "Ouagadougou",
+        "region": "Centre",
+        "country": "Burkina Faso",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Burkina Faso : Le 66ᵉ anniversaire de l’indépendance célébré en grande pompe avec une impressionnante parade militaire et paramilitaire à Ouagadougou Aconews",
+        "source": "Aconews",
+        "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNSXFxejYtZnFSZ3pWM3dxYU9pR2EwSWZMQk1LYjE5VkhaLUNjMkNrempRaUthODl0N1Flem9VQkE3dFl3cDRMTGxuNkdQWVMwMHlYQUhFX1UxTmhEOG50eGRyOEl6b2x4WXNhbFU1emJybUR3MnRzdWxkWmJXM25QV28tN2VqV2ZYWVluSXdNRS1DN080OXFENW00T0hIV1hONER4Q2RkWFBqcFdsdlJZMGxuQ0pfWHJPWHA0dS1vN1NTWkpRYXgxUGkzM1NYaGwtcWtxcDlsaGFOTnBZb3hLMWlSNDRaSGgzSG5BUk9QREdJOFl2OE8zSEpaRGRlNENraUlRSmNB?oc=5",
         "source_system": "Google Actualités — Burkina Faso",
         "language": "fr",
         "as_of": "2026-12-11"
@@ -2900,37 +3702,6 @@
         "summary": "Burkina Faso : Ibrahim Traoré affiche la puissance militaire de son pays lors d’un défilé historique Sahel Intelligence",
         "source": "Sahel Intelligence",
         "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQam11aVdQUml6eXNqd21UTmFnWlFxczYyXy02NTFnMU01b1p4czJiN0x1c2ZUc0RQUDJoN0p4RHhpVHN2Z3o0d3VUT0ZjcVFCR3doMjF2LV94OU9nUlBwY3h1YUtRUFFacGkwdWNTT29pR3k2Q2ViSFN6eW9PNms3Y29Nak5aMGxDMzc2TUJHbTBBcGFkZ0RBRDQzVzJ2MmkzZzBaMUNFWjJOTXBkZ3JkeGVfOHJtYkJmZU1MNFVoQ1hUbFpnVHJCX0ZpWEk3bTRuRy1NZzdR?oc=5",
-        "source_system": "Google Actualités — Burkina Faso",
-        "language": "fr",
-        "as_of": "2026-12-11"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.534,
-          12.366
-        ]
-      },
-      "properties": {
-        "id": "media_4397827617695661",
-        "date": "2026-12-11",
-        "title": "Burkina Faso : 15 000 personnes au défilé de la fête nationale à Ouagadougou",
-        "location": "Ouagadougou",
-        "region": "Centre",
-        "country": "Burkina Faso",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Burkina Faso : 15 000 personnes au défilé de la fête nationale à Ouagadougou africaradio.com",
-        "source": "africaradio.com",
-        "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMnlxcTFNbDN5UDZyMHFpNFFkWGhUN3hXMXQwMzM5eTRXSWIyb3BxT2tUSVNFdmhqUEJWeUxHUVF5TFJOaFpaRlhxZVRqUndMWkl4VWFMdXBVSVoxZ0d2OTVfTDZPUzUtZVJabEFZQ3RldG9BcFRqTG8wMHhjZ0UtOTlHTDRQZ3BFWnR5MmVRYmhrN2VhVFRHekM1Nnk3bExDV0ZKWTdXZHpVTnlfN0lDV20tNTZIUzhzTW1z?oc=5",
         "source_system": "Google Actualités — Burkina Faso",
         "language": "fr",
         "as_of": "2026-12-11"
@@ -3491,6 +4262,37 @@
     },
     {
       "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.979,
+          18.086
+        ]
+      },
+      "properties": {
+        "id": "media_74c805bb3a6b21f2",
+        "date": "2026-12-09",
+        "title": "Mauritanie : la cocaïne n’est plus seulement en transit, elle trouve désormais son marché à Nouakchott",
+        "location": "Nouakchott",
+        "region": "Mauritanie",
+        "country": "Mauritanie",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "autre",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "centre de localité approximatif",
+        "summary": "Mauritanie : la cocaïne n’est plus seulement en transit, elle trouve désormais son marché à Nouakchott Cridem",
+        "source": "Cridem",
+        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00TEFTSldybmQ1WlFlNE9Zcjc1S2JkRzZHX1psNmxnNVcxTG1kZHJNSFBIOWlUNHJ2alh5MURSNXh1ak9veVk5WDJpME83eWgxLVVWRjRNMA?oc=5",
+        "source_system": "Google Actualités — Mauritanie",
+        "language": "fr",
+        "as_of": "2026-12-09"
+      }
+    },
+    {
+      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "media_6fcca4c2db77062d",
@@ -3858,37 +4660,6 @@
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -15.979,
-          18.086
-        ]
-      },
-      "properties": {
-        "id": "media_74c805bb3a6b21f2",
-        "date": "2026-12-08",
-        "title": "Mauritanie : la cocaïne n’est plus seulement en transit, elle trouve désormais son marché à Nouakchott",
-        "location": "Nouakchott",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Mauritanie : la cocaïne n’est plus seulement en transit, elle trouve désormais son marché à Nouakchott Cridem",
-        "source": "Cridem",
-        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00TEFTSldybmQ1WlFlNE9Zcjc1S2JkRzZHX1psNmxnNVcxTG1kZHJNSFBIOWlUNHJ2alh5MURSNXh1ak9veVk5WDJpME83eWgxLVVWRjRNMA?oc=5",
-        "source_system": "Google Actualités — Mauritanie",
-        "language": "fr",
-        "as_of": "2026-12-08"
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "media_0445fc582f80eb6c",
@@ -3933,6 +4704,31 @@
         "source": "La Provence",
         "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVG9HQ2hsSzAtYUYxUFlnZHl1anRmaTJqanNRYzdDaXZwNGVvYnJSNUdsS2hSSG16LWF6WFdDWmhQVXNyWkpuM1lmMFh5VVBPUmV4UGg1SEJpaUo4S2R5Mm5nU2tUT252ZHZhdnplelFVSEQwdFAzWEprQlZSUjBCWTRTN3BKZUtEWmtmd1BwSXZMWmJ1cGR2djhmNDlHbVVoMy10UHpNZ01Ua2JmaFotX3RITUNmaktIM2FwS1RzMWJkUU9YLTQtVmdldWNkNTVyYzVxRkxhby1TeEFGbHhCMTZiSlhtY0ZmTGkzSFdlV3BfYTRlQmZZTDhTSXNPR01NcFRQSkhmRQ?oc=5",
         "source_system": "Google Actualités — Burkina Faso",
+        "language": "fr",
+        "as_of": "2026-12-08"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "id": "media_585a2eeefaa0a4ba",
+        "date": "2026-12-08",
+        "title": "Le président Ghazouani : « la sécurité de l'eau est une priorité stratégique pour la Mauritanie et un défi croissant dans la région du Sahel",
+        "location": "Mauritanie — lieu à confirmer",
+        "region": "Mauritanie",
+        "country": "Mauritanie",
+        "layer": "event",
+        "layer_label": "Signal médiatique",
+        "category": "sécurité",
+        "actor": "À vérifier",
+        "status": "Signal médiatique — vérification requise",
+        "confidence": "faible",
+        "precision": "non géolocalisé",
+        "summary": "Le président Ghazouani : « la sécurité de l'eau est une priorité stratégique pour la Mauritanie et un défi croissant dans la région du Sahel Saharamedias Fr",
+        "source": "Saharamedias Fr",
+        "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMG5SNGg0YWtBOVVXblRXZ3dIWmJIcmlVdmdReEFUeHJQQUVGZU1WQTdIdkpGWHlrcHB1cUJTUlByUXJnc3lqTFNCcE14bllyOVpLOF83aXp5REpwSTh1WUhwRWxDRno0ZmZnTnlhX2lVQlBGOUE2YmhxdWhSaEJlYVlldm5xaWhqcE1HY0xGbXdVYm9jcHRBeFdKTWJlRkljZFVEZ2t3TWlDTHpoRnlyRUxDRkppcFpEaHBVWmJ6RGc0dkZGQmtNTDI5VWgyTTZoXy01SVZxNGl4SHlmN2ZTMUtzZk5GSzN5RFhSUnd1MjV1NnJ4bHZZ?oc=5",
+        "source_system": "Google Actualités — Mauritanie",
         "language": "fr",
         "as_of": "2026-12-08"
       }
@@ -4016,37 +4812,6 @@
         "source_system": "Google Actualités — Mali",
         "language": "fr",
         "as_of": "2026-12-08"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.409,
-          18.443
-        ]
-      },
-      "properties": {
-        "id": "media_ce6da53f257cb51c",
-        "date": "2026-12-07",
-        "title": "Sécurité à Kidal : le Général Oumar Diarra salue la montée en puissance des FAMa, rend hommage à feu le Général Sadio Camara et détaille le cap de la stabilisation",
-        "location": "Kidal",
-        "region": "Kidal",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "FAMa / État malien",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Sécurité à Kidal : le Général Oumar Diarra salue la montée en puissance des FAMa, rend hommage à feu le Général Sadio Camara et détaille le cap de la stabilisation Bamada.net",
-        "source": "Bamada.net",
-        "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMEt1RVlaMEVPTjJhVzJqZkE2SVhZZFRvWUJxdWV6bDMzbGVFNDZXOElrQWJoeHBrWi1FQnY5X1FfdzJFRVZnQlhqOEgzOFUtSjkyMDZOTVU2MnB3Z2MzRFl3dExuZGNIajk0MDlsdGoyVTBHTHBIVktFSTJVSlFGV2gwN1JkaU5lWWZQLTlJMUxrLXVfOV9TcktHQ3RRUjFaXzZYTDMwaGR4R2cwOEtmQk91cW1yeE5UMXdvV0gyR29ZTVp5V0dSSkVfOW9jWjE3eklRREEyY3p4UlRST2phR1E2clVnWGFtWTUyc1NzbGJmS0x4UDZGLVhERlNpUWEteXBOMXBzOEpVcVk?oc=5",
-        "source_system": "Google Actualités — Mali",
-        "language": "fr",
-        "as_of": "2026-12-07"
       }
     },
     {
@@ -4259,17 +5024,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -15.979,
-          18.086
+          2.11,
+          13.514
         ]
       },
       "properties": {
-        "id": "media_71faa84e210fb229",
+        "id": "media_91c223a7ab649028",
         "date": "2026-12-06",
-        "title": "Nouakchott : le ministère de l’Intérieur annonce une enquête après l’incendie du marché Capitale",
-        "location": "Nouakchott",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
+        "title": "Tchad : l'expulsion des Mahamid, nouveau front entre N'Djamena et Niamey",
+        "location": "Niamey",
+        "region": "Niamey",
+        "country": "Niger",
         "layer": "event",
         "layer_label": "Signal médiatique",
         "category": "autre",
@@ -4277,10 +5042,10 @@
         "status": "Signal médiatique — vérification requise",
         "confidence": "faible",
         "precision": "centre de localité approximatif",
-        "summary": "Nouakchott : le ministère de l’Intérieur annonce une enquête après l’incendie du marché Capitale Cridem",
-        "source": "Cridem",
-        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QVjlMRjU4Uk9VbXFVdVVRQXpnTVczRmFCcnByOGN4eHlmaU9ZRE9PZTJKeEVmdnF0ekQyQXpDbEphNlhXTkczR3pQdjRtVzJxdjVVUHVUa3VicllK?oc=5",
-        "source_system": "Google Actualités — Mauritanie",
+        "summary": "Tchad : l'expulsion des Mahamid, nouveau front entre N'Djamena et Niamey Timbuktu Institute",
+        "source": "Timbuktu Institute",
+        "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUmY4OXFNc1NjVzllMlZ5blVHUVFyRS1EV2IyRzVjbmZxS19LUkMxZG1ZRzZ6R0dMN2JCXzNIajdGcmhoSVhyV3huWF94cEdyV0NlZ0hibXlWanhxc0x1QTB6OTVhVE12OGE5RXI5UW5JVU0wdm9yVU1mNDNqUS1vZHFxM3Fmd1JGSFpvRlk1VGZVSG41ZnNtUm9VQlA2ckVWek9SV2RqV3ZLaFpFZ1liek0tSDZTT1IzcmFfSTBLZU45SEhNak0wZHA1UGJSeHBIVEtsMlhEaw?oc=5",
+        "source_system": "Google Actualités — Niger",
         "language": "fr",
         "as_of": "2026-12-06"
       }
@@ -4349,62 +5114,25 @@
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -15.979,
-          18.086
-        ]
-      },
+      "geometry": null,
       "properties": {
-        "id": "media_3c45137f53c6687c",
+        "id": "media_7148e1271869f181",
         "date": "2026-12-06",
-        "title": "Mauritanie : Nouakchott : un violent incendie ravage plusieurs magasins au marché Capitale",
-        "location": "Nouakchott",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
+        "title": "Les drones à bas prix bouleversent l'équilibre militaire au Sahel et privent les armées de leur supériorité aérienne",
+        "location": "Burkina Faso — lieu à confirmer",
+        "region": "Burkina Faso",
+        "country": "Burkina Faso",
         "layer": "event",
         "layer_label": "Signal médiatique",
-        "category": "autre",
+        "category": "sécurité",
         "actor": "À vérifier",
         "status": "Signal médiatique — vérification requise",
         "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Mauritanie : Nouakchott : un violent incendie ravage plusieurs magasins au marché Capitale Cridem",
-        "source": "Cridem",
-        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LeFE0Z0pwcjUwQ21zSWNJeHpWZWEtdUJRa0JsTUNtc1hYZkpOY05RN0Q0Tmc4dVFfaGE4RHRuUmlzbGVKb0MzYjlkNnViY1l4MGhyQXF5alJMWlVv?oc=5",
-        "source_system": "Google Actualités — Mauritanie",
-        "language": "fr",
-        "as_of": "2026-12-06"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -15.979,
-          18.086
-        ]
-      },
-      "properties": {
-        "id": "media_a5a2902e749ab5c7",
-        "date": "2026-12-06",
-        "title": "Mauritanie : Cocaïne à Nouakchott : le scandale de la voiture diplomatique qui aurait franchi les frontières pendant deux ans sans contrôle",
-        "location": "Nouakchott",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Mauritanie : Cocaïne à Nouakchott : le scandale de la voiture diplomatique qui aurait franchi les frontières pendant deux ans sans contrôle Cridem",
-        "source": "Cridem",
-        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0teHJLRlZNQ1J4bU9MRXJYbi1kNzNmNGt4ZTh0SnFQLUc4SGV6SENiMDlHa29KRy1yM0t0ZUdqNW1FRHM0VWRpVG9DUzJUUGxJV0ZsM3BGWHJ2bVpv?oc=5",
-        "source_system": "Google Actualités — Mauritanie",
+        "precision": "non géolocalisé",
+        "summary": "Les drones à bas prix bouleversent l'équilibre militaire au Sahel et privent les armées de leur supériorité aérienne Atalayar",
+        "source": "Atalayar",
+        "source_url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaDVoNm1CYU92UXpqLXJJQjJoQTk1bzlkUnB0YWlrVWs3VERuenE4czQzdmFzdEJzcE5oRGtwOHowSC1FRTYtRy1FWWROcHl3TWp5emtjZG1tTW1OazkxTHJpSTBfLWVhOFEtaVY0cVJRWkVCRjBtTnMySkpXMEMweHBFcFB5V0F4bHdIeUFvMXZnSzlzeVJEMVlMTGxZOXJybk5vSTBfNjF4ZjBFUFJ2cGVlTVltVnZVZTluQVNfaDBka1ZDZFZFeURjSEpqZ1VLUWhiSmY4UTRFd1pra1puUUJNbDRrQS1pSGpXTXhIaHBEaU9WbVBTT1NR?oc=5",
+        "source_system": "Google Actualités — Burkina Faso",
         "language": "fr",
         "as_of": "2026-12-06"
       }
@@ -4728,37 +5456,6 @@
     },
     {
       "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -15.979,
-          18.086
-        ]
-      },
-      "properties": {
-        "id": "media_2fb73e22d2118666",
-        "date": "2026-12-04",
-        "title": "Mines et gaz : Nouakchott table sur un bond de 69 % des recettes extractives en 2027",
-        "location": "Nouakchott",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Mines et gaz : Nouakchott table sur un bond de 69 % des recettes extractives en 2027 Points Chauds Online",
-        "source": "Points Chauds Online",
-        "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORkxJSFBUWE00NlJ2NzE3UXZwZXowSW51c21jTEJBbUNGRFl0eXI2MWNEaHVndjk4aHZ3X1c2eXFzTUFBcG4yelA0ZVZ4ZmZRS0tfNFlGUUlveUVYRFpCOXVKbHA5TTNxRWhuYjk0WnlkS1BIRzdvTnJpamt0a1JFemNrcGlzdllDT1hqdGhiZFRMVTlZUVdoY2VIekJaRUlmeUhKam9HS2xaNWc?oc=5",
-        "source_system": "Google Actualités — Mauritanie",
-        "language": "fr",
-        "as_of": "2026-12-04"
-      }
-    },
-    {
-      "type": "Feature",
       "geometry": null,
       "properties": {
         "id": "media_020e61ce25c963a7",
@@ -4777,37 +5474,6 @@
         "summary": "Mali: à Tonka sous blocus jihadiste, au moins 19 civils tués par le Jnim et par l'armée RFI",
         "source": "RFI",
         "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOENxMDVGN2w1UWVHTEU3dEREMjBDLTRiVy03MEJlYllXWlJ3VjJ5Rjh0VkV2X1JPdEVVSVg0QWllRnBYV0xfZm1RTGdDd25RSkoyZTVUVFA2bkNsbFEycFBWbERfM0tkMUZUNkVwY3NlM3VuNDJOZG92dWI4Wld6ay0yci1uQ29uaEgtVlo2TnZOSnZDckNIejFXelNneTU2ZzBSWW04aUREdUVPNGJ1Z1RSbC15MmtlSFowZzVJQVRnUVBKRGJITWN5LXNPdkF4dkZmdXpn?oc=5",
-        "source_system": "Google Actualités — Mali",
-        "language": "fr",
-        "as_of": "2026-12-04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.987,
-          14.251
-        ]
-      },
-      "properties": {
-        "id": "media_9dc313076e36bb74",
-        "date": "2026-12-04",
-        "title": "Mali : les FAMa frappent des positions terroristes à Soungha-Marka et Niono",
-        "location": "Niono",
-        "region": "Ségou",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "FAMa / État malien",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Mali : les FAMa frappent des positions terroristes à Soungha-Marka et Niono APAnews - Agence de Presse Africaine",
-        "source": "APAnews - Agence de Presse Africaine",
-        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDRtWklnM3JxeFZUM1M0QnJ2Ql9OR2VZSDVvb2pDVzdLa2ptX3U0V2tqUVVyUmJXQXZaU2VmaWJpb0s0eTZmaWJFakw1X1J0WTJlaHRvZTRqSk1XVTVxckFqWHY2ZWIxdmRXV2tLYU5OMW4wTEdnNm5iUXZ2LVdKYkpRQVdHajNaR3djeHF6MkdibEt6RzRMUW44OEw4UGE2N2VHdjM5bk1DQQ?oc=5",
         "source_system": "Google Actualités — Mali",
         "language": "fr",
         "as_of": "2026-12-04"
@@ -4836,68 +5502,6 @@
         "source_system": "Google Actualités — Niger",
         "language": "fr",
         "as_of": "2026-12-04"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -15.979,
-          18.086
-        ]
-      },
-      "properties": {
-        "id": "media_2ca51e0f321d3e83",
-        "date": "2026-12-03",
-        "title": "Pékin accorde à Nouakchott un don de 200 millions de yuans pour des projets à impact rapide",
-        "location": "Nouakchott",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Pékin accorde à Nouakchott un don de 200 millions de yuans pour des projets à impact rapide Points Chauds Online",
-        "source": "Points Chauds Online",
-        "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEhBaXpaMFVRXzZGQ3lTTW1BU2w3Z2pwRjA3UFFNZHRJaXFJYm9qVWZFUGxjeENUcHpJTG5wYkwtS3NFY25HYzlUY2FJREJub1IzQUV2TTZiNmwxZEphVVE4czVoNVYxZm5DZkFsdW1WVlR3YS12QUQxX2hDbGFFd1Z5REUzNm9NUG1kVTV3eDN6LVVHMkRYUlVSOHdGZklZM1pMdGRfemdrVk1iOTJjZGwyTENDRTRmeVE?oc=5",
-        "source_system": "Google Actualités — Mauritanie",
-        "language": "fr",
-        "as_of": "2026-12-03"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.454,
-          14.207
-        ]
-      },
-      "properties": {
-        "id": "media_cda83f098354f409",
-        "date": "2026-12-03",
-        "title": "Niger Factsheet Multisectorielle: Résultats MSNA 2026 - Région Tillabéri (Octobre 2026)",
-        "location": "Tillabéri",
-        "region": "Tillabéri Region",
-        "country": "Niger",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Niger Factsheet Multisectorielle: Résultats MSNA 2026 - Région Tillabéri (Octobre 2026) ReliefWeb",
-        "source": "ReliefWeb",
-        "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZXNvajQxSFphVDN2dEdZUGc4MlotcVZ6WEVHTWFKZ3pnRWJ2eXgySTR6YlNrVmhBekl6d0dSMzFtYjhPOVhzRmNHS0xfeXdLVHAyaUp5RldTVndMaGwzWldFOEFaYW5rbXFmbzFQRTZ4X0dzY3VYaG56c2l1SVl2WlRWVERVbE1uVVNiYllnOHpGTG4xYmltUHFHTTVLVVlXQlFhQlJtSDVTcmVKX1NmVWFfcThSZmxn?oc=5",
-        "source_system": "Google Actualités — Niger",
-        "language": "fr",
-        "as_of": "2026-12-03"
       }
     },
     {
@@ -6619,592 +7223,6 @@
         "source_system": "Google Actualités — Mali",
         "language": "fr",
         "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_2e034317f2f9484c",
-        "date": "2026-11-25",
-        "title": "Mali : Opération Dougoukoloko, les FAMa frappent plusieurs positions de groupes armés",
-        "location": "Mali — lieu à confirmer",
-        "region": "Mali",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "FAMa / État malien",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Mali : Opération Dougoukoloko, les FAMa frappent plusieurs positions de groupes armés koaci",
-        "source": "koaci",
-        "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcmtPN0J2OG9XN1FVR2dDXzZwLVhLQzVrVUlIQTktTUF6bG5sVjNPc3FGb1A3MTJDUHFKMDJ3OVlsV3dNcHk3WTFNTFhMbFA2LVFYUVcxQnVhVmJqRDRzTFd2VGF1MXphMTJrRzIzTkRhODN0clEzMENkd3ZzVHhmZjdnbzZ1SkI3TDYyVGoyTDE5bEx6NmhVWnhuZ2xKZ2QzUHBXVFZyckNyZndhUWZZQmd4elNTbVB4ckc4MXBhcnVKby1BUGNzeHl3OXFNbUVPOGcxdGFNSkd2M2tpWFVLdUM3cTE?oc=5",
-        "source_system": "Google Actualités — Mali",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_98c706c9dfac0f51",
-        "date": "2026-11-25",
-        "title": "Mali : Les FAMa neutralisent au moins une dizaine de terroristes lors de frappes dans plusieurs régions",
-        "location": "Mali — lieu à confirmer",
-        "region": "Mali",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "FAMa / État malien",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Mali : Les FAMa neutralisent au moins une dizaine de terroristes lors de frappes dans plusieurs régions Aconews",
-        "source": "Aconews",
-        "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQjZET1VCaGlxQ0hDYkV2cy1OQUFkWE1VcHl4M2hxZ1dtbDFsMllUTl9CSkVxUS1EaFJzR0VUUWdCWTJtM2NuSEJ6aWNocGxaWEdGejRRQU53YnpEX0NTcXE4UGNIRXp5eWtoT01odDAzb0U4aG1idUxmWXB1TzJHWWd2YnlpMlRzLVQ3NG5RWWhhb1NjcVdSQ0tFcFl2cHhrdDdqZjVuY0VqOGJOWU41dFRVSVR1cWNBb2YyQS1SVQ?oc=5",
-        "source_system": "Google Actualités — Mali",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_5ccbd16038e03c47",
-        "date": "2026-11-25",
-        "title": "La Mauritanie condamne l'attaque perpétrée par la milice houthie contre l'une des tours financières de la capitale saoudienne, Riyad",
-        "location": "Mauritanie — lieu à confirmer",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "La Mauritanie condamne l'attaque perpétrée par la milice houthie contre l'une des tours financières de la capitale saoudienne, Riyad Cridem",
-        "source": "Cridem",
-        "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zbW1MbVA5WEVhNDZWYTJTWW1lLTJ4QzdHV0RlRmItdWpHY0luMl9HSHdmdWJEdWNRZ2tObEZkVFZONkhWTFdQQmVKd0hnT2ROc2xyRUp3UQ?oc=5",
-        "source_system": "Google Actualités — Mauritanie",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_3ba62975fe8e3869",
-        "date": "2026-11-25",
-        "title": "Forum d'Assouan : Abdoulaye Diop défend la place du développement dans la lutte contre le terrorisme au Sahel",
-        "location": "Mali — lieu à confirmer",
-        "region": "Mali",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Le ministre des Affaires étrangères et de la Coopération internationale, Abdoulaye Diop, a participé les 21 et 22 novembre 2026 à la 6e édition du Forum d'Assouan pour la paix et le développement durables, en Égypte.",
-        "source": "Malijet",
-        "source_url": "https://malijet.com/actualite-politique-au-mali/312967-forum-dassouan-abdoulaye-diop-defend-la-place-du-developp.html",
-        "source_system": "Malijet",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.534,
-          12.366
-        ]
-      },
-      "properties": {
-        "id": "media_262a6ed249671192",
-        "date": "2026-11-25",
-        "title": "DRONE DAY 2026 : LE PLUS GRAND RENDEZ-VOUS DRONE DU BURKINA EST DE RETOUR ! 😎",
-        "location": "Ouagadougou",
-        "region": "Centre",
-        "country": "Burkina Faso",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "moyenne",
-        "precision": "centre de localité approximatif",
-        "summary": "– Samedi 5 décembre à 9h – Stade du 4 Août - Ouagadougou – ENTRÉE GRATUITE Démonstrations aériennes spectaculaires, innovations de pointe, expériences immersives et surprises inédites. Le 5 décembre, les regards seront tournés vers le ciel. Soyez au rendez-vous. #DroneDay2026 #Innovation #Technologie #Drones #Ouagadougou - Communiqués",
-        "source": "LeFaso.net",
-        "source_url": "https://lefaso.net/spip.php?article151024=",
-        "source_system": "LeFaso.net",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_43cebcaa3ec77e3a",
-        "date": "2026-11-25",
-        "title": "Comment l’Ukraine perturbe les opérations russes en Afrique en frappant des navires de transport d’armes en Méditerranée",
-        "location": "Mali — lieu à confirmer",
-        "region": "Mali",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Des drones navals ukrainiens ont attaqué, dimanche 22 novembre, deux navires russes dans les eaux libyennes. Des images satellites suggèrent qu’un bateau de la flotte fantôme de Moscou pourrait avoir débarqué à Benghazi et envoyé au Mali de l’équipement militaire avant cet assaut.",
-        "source": "Le Monde Afrique",
-        "source_url": "https://www.lemonde.fr/afrique/article/2026/11/25/comment-l-ukraine-perturbe-les-operations-russes-en-afrique-en-frappant-des-navires-de-transport-d-armes-en-mediterranee_6815117_3212.html",
-        "source_system": "Le Monde Afrique",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_cd33cab79bdb9423",
-        "date": "2026-11-25",
-        "title": "CAN 2027 : La Mauritanie attaque, le Burkina Faso risque le forfait",
-        "location": "Burkina Faso — lieu à confirmer",
-        "region": "Burkina Faso",
-        "country": "Burkina Faso",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "CAN 2027 : La Mauritanie attaque, le Burkina Faso risque le forfait Senego.com",
-        "source": "Senego.com",
-        "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSHhXLU1Gd0NuMGpUMEhLYXNMc3JSRUFMdDBDcnU2a3B6dWJZQlBoSEdlMXVOcUJsdWdZVldGd1VHN2NJY2VMM29hVWI0b0hyMFplSGFwN2RZVmZyWGxsZnNyVm4xaXNhbXB1WnlISC00VnV5UldONGZIRmVER0xoWVYyNkU2eUs0ZGlvbVlra2Q3X0ZKUGNrT3JhZDY?oc=5",
-        "source_system": "Google Actualités — Burkina Faso",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -9.192,
-          14.54
-        ]
-      },
-      "properties": {
-        "id": "media_d996b98dc9158025",
-        "date": "2026-11-25",
-        "title": "Axe Dièma-Kayes : un braqueur présumé arrêté près de Madina",
-        "location": "Diéma",
-        "region": "Kayes",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "moyenne",
-        "precision": "centre de localité approximatif",
-        "summary": "Le commissariat de police de Dièma a arrêté, le 19 novembre 2026, un jeune homme de 26 ans soupçonné de braquages sur l'axe Dièma-Kayes. Identifié par les initiales A.S., il a été interpellé près du village de Madina, après plusieurs signalements d'attaques sur cette route.",
-        "source": "Malijet",
-        "source_url": "https://malijet.com/les_faits_divers_au_mali/312966-axe-diema-kayes-un-braqueur-presume-arrete-pres-de-madina.html",
-        "source_system": "Malijet",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.987,
-          14.251
-        ]
-      },
-      "properties": {
-        "id": "media_7dc673bc4e118819",
-        "date": "2026-11-25",
-        "title": "Attaque terroriste de Niono et grève de l’Enseignement supérieur : La CNDH-Mali appelle à la protection des civils et au dialogue social",
-        "location": "Niono",
-        "region": "Ségou",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Attaque terroriste de Niono et grève de l’Enseignement supérieur : La CNDH-Mali appelle à la protection des civils et au dialogue social Bamada.net",
-        "source": "Bamada.net",
-        "source_url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYnRLUWpKM3lIOGU1SzlseWRINFEyUVlqNHFMdzQyVlVSY2g3RGZHQUZBTG1hSl9QOTc4UXFWTWloLUhrQUk3ZDhIekVGN3FrY2NxQ0hxMUYtdUQ0UC1VWm42c0RSWHFUMDhvc0IydzdQc3liaVQtTGk3aFVXSW5uY1RGbjJLRVlCUElVcHFDTDlYdElQVTllSVBBTTZiNFNCclZjWVI2Wm9tcENYX3NoRHpKUENLTzNJVVB5aDhJSWdOQW54cjZvUnhlbjFBT281di1hbTA5M2sxbHpLZ1JHY2dWZmZFbkk?oc=5",
-        "source_system": "Google Actualités — Mali",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_b9d668268c1199a2",
-        "date": "2026-11-25",
-        "title": "Attaque de navires russes en Libye : l’Ukraine en guerre au-delà de ses frontières",
-        "location": "Burkina Faso — lieu à confirmer",
-        "region": "Burkina Faso",
-        "country": "Burkina Faso",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Attaque de navires russes en Libye : l’Ukraine en guerre au-delà de ses frontières Mediapart",
-        "source": "Mediapart",
-        "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSmtKWVNjYUFLUVEzVmtWNVg4aGpWNXh3LUo3VlpGQmJsUThOX3kzQzM5bDYtaE9HR3gzT2h6d2ROVTlzS0hYWV9CbXBMYzJwb0RLZFJrdERfaDBBUkdqcGZhSDlhNVhsOW40eUh6eUtSQWlIZXhXRzA4ZVdvdEc3b1FYdlROTWJhQXJEZjdPT3lNNnZNV1NBaXdGbjlrQTlPNDM1WkNLNUE0emxER3IzemppWXJJR2RVbW1CTGRwT1pJd3IxTjlac1B6UG9uNEU?oc=5",
-        "source_system": "Google Actualités — Burkina Faso",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.987,
-          14.251
-        ]
-      },
-      "properties": {
-        "id": "media_4faf3d3f2f6402ae",
-        "date": "2026-11-25",
-        "title": "Attaque de Niono : les FAMa traquent les assaillants, une dizaine de terroristes neutralisés https://t.co/dUGJD3uMgs - X",
-        "location": "Niono",
-        "region": "Ségou",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal réseau social",
-        "category": "sécurité",
-        "actor": "FAMa / État malien",
-        "status": "Signal réseau social — recoupement requis",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Attaque de Niono : les FAMa traquent les assaillants, une dizaine de terroristes neutralisés https://t.co/dUGJD3uMgs X",
-        "source": "Malijet",
-        "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KYmpSVFdMbG5FeDJmeVNZRlhoYm1MYjNILVF5TjRhLVd3NlJxdVdJdUhDU2ZSRVJPYl9rRUhpcWcwT1NsZ3dfTlhEdE04ZWpHU2lqVDI4TVBsQ1RXNDBibEhn?oc=5",
-        "source_system": "X indexé — @Malijetactu",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.987,
-          14.251
-        ]
-      },
-      "properties": {
-        "id": "media_d1e97445f2f6df1e",
-        "date": "2026-11-25",
-        "title": "Attaque de Niono : les FAMa traquent les assaillants, une dizaine de terroristes neutralisés",
-        "location": "Niono",
-        "region": "Ségou",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "FAMa / État malien",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "moyenne",
-        "precision": "centre de localité approximatif",
-        "summary": "L'opération Dougoukoloko a vu les FAMa et leurs partenaires mener des frappes aériennes dans plusieurs régions maliennes, les 23 et 24 novembre 2026. Elles poursuivent notamment la traque des auteurs de l'attaque contre Niono. Selon l'État-major général des armées, au moins une dizaine de terroriste...",
-        "source": "Malijet",
-        "source_url": "https://malijet.com/actualte_dans_les_regions_du_mali/312971-attaque-de-niono-les-fama-traquent-les-assaillants-une-di.html",
-        "source_system": "Malijet",
-        "language": "fr",
-        "as_of": "2026-11-25"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_bbb15e4b3ac7d9b1",
-        "date": "2026-11-24",
-        "title": "Opération Dougoukoloko : 34 terroristes neutralisés et plus de 90 motos détruites en quatre jours",
-        "location": "Mali — lieu à confirmer",
-        "region": "Mali",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "FAMa / État malien",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Les Forces armées maliennes (FAMa), appuyées par leurs partenaires, ont mené, entre le 20 et le 23 novembre 2026, une série de frappes contre la logistique des groupes terroristes, dans le cadre de l'opération Dougoukoloko. Bilan annoncé par l'État-major général des armées : 34 terroristes neutralis...",
-        "source": "Malijet",
-        "source_url": "https://malijet.com/actualte_dans_les_regions_du_mali/312962-operation-dougoukoloko-34-terroristes-neutralises-et-plus.html",
-        "source_system": "Malijet",
-        "language": "fr",
-        "as_of": "2026-11-24"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_8e660eb75a3ddf33",
-        "date": "2026-11-24",
-        "title": "Nigéria : près de 60 morts dans des attaques de représailles tribales dans le centre ouest du pays",
-        "location": "Mauritanie — lieu à confirmer",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Le bilan des attaques de représailles qui ont visé des membres de l’ethnie peule dans le centre-ouest du Nigeria ce week-end s’élève désormais à plus de 60 morts, a déclaré lundi à l’AFP une association d’éleveurs. Ces attaques ont été menées en représailles à une attaque meurtrière perpétrée par des hommes armés connus localement sous [...]",
-        "source": "Sahara Médias",
-        "source_url": "https://fr.saharamedias.net/nigeria-pres-de-60-morts-dans-des-attaques-de-represailles-tribales-dans-le-centre-ouest-du-pays/",
-        "source_system": "Sahara Médias",
-        "language": "fr",
-        "as_of": "2026-11-24"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_df1a7c0811a108df",
-        "date": "2026-11-24",
-        "title": "Militaires libérés au Mali : raid spectaculaire des Fama et d’Africa Corps ou opération menée sans combat ?",
-        "location": "Mali — lieu à confirmer",
-        "region": "Mali",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "FAMa / État malien",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Militaires libérés au Mali : raid spectaculaire des Fama et d’Africa Corps ou opération menée sans combat ? Jeune Afrique",
-        "source": "Jeune Afrique",
-        "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSndBYm9lNG9aVXhZWjJyTkNkZi1JYVVMYUItWlhQZzVmU0YzMjRtd3BKbmNqX281akF5Y3NaUmo5OVNRcWJHRDFzQlBybVQ0dU5rc25mRmZQMFBRbG1hUW9HaUV1SlVfaXo0ZHRIWlByTzRKSGJSTXpqTlpvWmNLYWw4UnpqX2dqRUJES1FtRE5MNlpxNHBfUkVlWWtmcnRuMGdEM29YTGloMU1kazByaFZaa0NzVkVtRkNmRExGSElBdW5KcENTSXZDYkFHVUh3TktheEJoVEFOQW1LS1ZvR185aGE?oc=5",
-        "source_system": "Google Actualités — Mali",
-        "language": "fr",
-        "as_of": "2026-11-24"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_334f4cc473972aaa",
-        "date": "2026-11-24",
-        "title": "Mali : l’armée annonce une série d’opérations contre les groupes armés ayant permis de mettre hors d’état de nuire plusieurs assaillants",
-        "location": "Mauritanie — lieu à confirmer",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "L’armée malienne a annoncé avoir mené une série d’opérations militaires et de sécurité dans quatre régions du pays, qui ont abouti à la mort de plusieurs assaillants et à la destruction de véhicules et de motos, ainsi qu’à des frappes contre des sites que des groupes armés, selon elle, utilisent pour héberger leurs combattants et [...]",
-        "source": "Sahara Médias",
-        "source_url": "https://fr.saharamedias.net/mali-larmee-annonce-une-serie-doperations-contre-les-groupes-armes-ayant-permis-de-mettre-hors-detat-de-nuire-plusieurs-assaillants/",
-        "source_system": "Sahara Médias",
-        "language": "fr",
-        "as_of": "2026-11-24"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_bae607169f8624e0",
-        "date": "2026-11-24",
-        "title": "Le Cameroun forme une nouvelle unité d’élite pour lutter contre le terrorisme dans la région du lac Tchad",
-        "location": "Tchad — lieu à confirmer",
-        "region": "Tchad",
-        "country": "Tchad",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Le Cameroun forme une nouvelle unité d’élite pour lutter contre le terrorisme dans la région du lac Tchad Africa Defense Forum",
-        "source": "Africa Defense Forum",
-        "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV0U3TUk4QUtNTS1XQjV2cHA1QjVuWklLWWV3dmZjNHhhTWRqaS1zbWRneGpvOE4yLWc0LU9IeDFSeVBMVDRyZ1c2UzdSMEhlcWpOdW13NzZfYUJ6ZHkwTVpuV2xpZVJQa3JGMWpGWXpySGxDdjVlTDd6NGRqSDVwWHdKWUUzMFV3TjQ4WVdRdkItTUg1bzdPREdIVUNGNTF6eGlVUEtWLUV6QzNONmp6WV9ZMDlqNzFHRi1UcTh4RTFxaklUVElXbGtvemxCYUZITlh2MUJzZmw?oc=5",
-        "source_system": "Google Actualités — Tchad",
-        "language": "fr",
-        "as_of": "2026-11-24"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_3cc325a69e9f3c36",
-        "date": "2026-11-24",
-        "title": "Journée internationale pour l'élimination de la violence à l'égard des femmes : Monsieur X ou l'art de prêcher l'émancipation et de pratiquer la domination",
-        "location": "Burkina Faso — lieu à confirmer",
-        "region": "Burkina Faso",
-        "country": "Burkina Faso",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "En public, il défend les femmes. En privé, il les brime. Portrait de monsieur X. À l'occasion du 25 novembre, Journée internationale pour l'élimination de la violence à l'égard des femmes. Monsieur X est un homme respectable. Du moins, en apparence. Dans les cérémonies officielles et les rencontres professionnelles, il ne manque jamais une occasio…",
-        "source": "LeFaso.net",
-        "source_url": "https://lefaso.net/spip.php?article151000=",
-        "source_system": "LeFaso.net",
-        "language": "fr",
-        "as_of": "2026-11-24"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_e24301e97966d8c9",
-        "date": "2026-11-24",
-        "title": "Au Niger, 11 militaires tués dans une attaque de Boko Haram dans le sud-est du pays",
-        "location": "Niger — lieu à confirmer",
-        "region": "Niger",
-        "country": "Niger",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "À vérifier",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Au Niger, 11 militaires tués dans une attaque de Boko Haram dans le sud-est du pays Ouest-France",
-        "source": "Ouest-France",
-        "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOS1RHS0tkaXhCU3FYWjI2c3lHbWNxWnVwS0tFSVlSMGNOQ2c0MDFORDl3VEVaN01jU3ZTMVg1ak1xMlJGanpiRlVuSFU2Tld4ZVFjZ0w3dHNyRFJRX3JxSHgwV1owRVhOQjFodTlJdGRibHFiVkE3TWNXRndCSHRWdk5qU2w5VG9hSWYtRnNJUldRSjhvTUxQNG5SUTNuZEJ1N1NBSjJCS3NzeFRjQ2pTclJqWl91TGF1VnVYdGV2WUdnNGwzX1U0NXB6Sm9UTkxtOFZtdnpSWjZGZkFMeTNDTGFZNVc1NGs3emdNa0FPNEg?oc=5",
-        "source_system": "Google Actualités — Niger",
-        "language": "fr",
-        "as_of": "2026-11-24"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          1.409,
-          18.443
-        ]
-      },
-      "properties": {
-        "id": "media_2528e4147e787f88",
-        "date": "2026-11-23",
-        "title": "Opérations FAMA : Des frappes chirurgicales à Kidal et Niono",
-        "location": "Kidal",
-        "region": "Kidal",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "autre",
-        "actor": "FAMa / État malien",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "centre de localité approximatif",
-        "summary": "Opérations FAMA : Des frappes chirurgicales à Kidal et Niono Maliweb",
-        "source": "Maliweb",
-        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTjltZ2x6S2VWSmVFYTN0amxxd0Npdmhkd29NOHljUFdIYUZ1VUdpMHJtZmd1ZzhaQkw1WXJRSUNMUUhXYlZOVmNaaHZZLUdNM0lBeG5CNXRQYkJEeDZZNGc1ZXZpLWhsRGZSQ244NWtKb2F4dnhJR3NZMEVrTnV0WG5sVEtXUHBYVzhtbEU1eHBNTE10cjlMc25WcElmRzdoM0tKcG80eGdGdw?oc=5",
-        "source_system": "Google Actualités — Mali",
-        "language": "fr",
-        "as_of": "2026-11-23"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_2223be784e32d6cc",
-        "date": "2026-11-23",
-        "title": "Opération Dougoukoloko : l'armée annonce des frappes dans quatre secteurs",
-        "location": "Mali — lieu à confirmer",
-        "region": "Mali",
-        "country": "Mali",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "FAMa / État malien",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "L'armée malienne affirme avoir mené plusieurs opérations le dimanche 22 novembre 2026 dans les secteurs de Diabaly, Anéfis, Tonka et Indelimane. Selon un communiqué de l'État-major général des armées, ces actions ont permis de neutraliser plusieurs terroristes et de détruire des véhicules et des mot...",
-        "source": "Malijet",
-        "source_url": "https://malijet.com/actualte_dans_les_regions_du_mali/312945-operation-dougoukoloko-larmee-annonce-des-frappes-dans-qu.html",
-        "source_system": "Malijet",
-        "language": "fr",
-        "as_of": "2026-11-23"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": null,
-      "properties": {
-        "id": "media_b3c207565e8fd0cd",
-        "date": "2026-11-23",
-        "title": "Mali : le Jnim attaque les camps de l’armée à Niono, l’hôpital de la ville touché par les combats",
-        "location": "Mauritanie — lieu à confirmer",
-        "region": "Mauritanie",
-        "country": "Mauritanie",
-        "layer": "event",
-        "layer_label": "Signal médiatique",
-        "category": "sécurité",
-        "actor": "JNIM / GSIM",
-        "status": "Signal médiatique — vérification requise",
-        "confidence": "faible",
-        "precision": "non géolocalisé",
-        "summary": "Mali : le Jnim attaque les camps de l’armée à Niono, l’hôpital de la ville touché par les combats Points Chauds Online",
-        "source": "Points Chauds Online",
-        "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZnBGckYxODV3MFcxTkdTTnU4R0dPSzhUODFxcmp6Y25BVWlqMGpxVHhPSmllczd3NFZwdEdCTEhVXzh0aW1LVHdsYXgyWW0tTGVwOTZ1OUp0WUp2eEw5RklwQnNSc01jX0pxamVKd01LMTZibVdPZ3A4V01NZmRicVk0MHFXWGVLd3piVldFNHVPRERVS2NpOURQY3NscUxOMGhlWDI1b3JjaUFha1BOT0sxa0l1dWd1eklJ?oc=5",
-        "source_system": "Google Actualités — Mauritanie",
-        "language": "fr",
-        "as_of": "2026-11-23"
       }
     }
   ]
