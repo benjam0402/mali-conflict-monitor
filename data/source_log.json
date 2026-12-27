@@ -1,14 +1,14 @@
 {
-  "window_start": "2026-11-11",
-  "publication_cutoff": "2026-12-24",
+  "window_start": "2026-11-12",
+  "publication_cutoff": "2026-12-25",
   "lookback_days": 14,
   "retention_days": 45,
   "min_days_delay": 2,
   "coord_decimals": 3,
   "sources_configured": 29,
   "sources_attempted": 29,
-  "successful_sources": 27,
-  "failed_sources": 2,
+  "successful_sources": 26,
+  "failed_sources": 3,
   "local_media_sources": 11,
   "social_targets": 7,
   "social_feeds_active": 7,
@@ -31,7 +31,7 @@
       "name": "Google Actualités — Mali",
       "kind": "rss",
       "status": "ok",
-      "articles": 61
+      "articles": 64
     },
     {
       "name": "Google Actualités — Niger",
@@ -43,19 +43,19 @@
       "name": "Google Actualités — Burkina Faso",
       "kind": "rss",
       "status": "ok",
-      "articles": 60
+      "articles": 61
     },
     {
       "name": "Google Actualités — Mauritanie",
       "kind": "rss",
       "status": "ok",
-      "articles": 88
+      "articles": 91
     },
     {
       "name": "Google Actualités — Tchad",
       "kind": "rss",
       "status": "ok",
-      "articles": 95
+      "articles": 100
     },
     {
       "name": "RFI Afrique",
@@ -103,7 +103,7 @@
       "name": "LeFaso.net",
       "kind": "rss",
       "status": "ok",
-      "articles": 57
+      "articles": 35
     },
     {
       "name": "Sahara Médias",
@@ -114,8 +114,9 @@
     {
       "name": "Tchadinfos",
       "kind": "rss",
-      "status": "ok",
-      "articles": 10
+      "status": "error",
+      "articles": 0,
+      "error": "Échec HTTP après 3 essais : HTTP Error 521:"
     },
     {
       "name": "Journal du Mali",
@@ -158,7 +159,7 @@
       "name": "X indexé — @StudioTamani",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 7
+      "articles": 8
     },
     {
       "name": "X indexé — @Malijetactu",
@@ -176,13 +177,13 @@
       "name": "X indexé — @actuniger",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 9
+      "articles": 7
     },
     {
       "name": "X indexé — @burkina24",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 26
+      "articles": 25
     },
     {
       "name": "X indexé — @ONUMauritanie",
@@ -194,16 +195,16 @@
       "name": "X indexé — @tchadinfos",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 7
+      "articles": 8
     }
   ],
-  "articles_fetched": 763,
-  "unique_articles": 716,
-  "fresh_signals": 172,
+  "articles_fetched": 742,
+  "unique_articles": 689,
+  "fresh_signals": 178,
   "retained_signals": 250,
   "manual_events": 0,
   "published_events": 250,
-  "mapped_events": 133,
-  "generated_at_utc": "2026-12-26T13:40:10+00:00",
-  "duration_seconds": 37.97
+  "mapped_events": 125,
+  "generated_at_utc": "2026-12-27T13:55:03+00:00",
+  "duration_seconds": 40.02
 }
