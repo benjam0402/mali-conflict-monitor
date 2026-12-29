@@ -1,6 +1,6 @@
 {
-  "window_start": "2026-11-12",
-  "publication_cutoff": "2026-12-25",
+  "window_start": "2026-11-14",
+  "publication_cutoff": "2026-12-27",
   "lookback_days": 14,
   "retention_days": 45,
   "min_days_delay": 2,
@@ -31,7 +31,7 @@
       "name": "Google Actualités — Mali",
       "kind": "rss",
       "status": "ok",
-      "articles": 64
+      "articles": 61
     },
     {
       "name": "Google Actualités — Niger",
@@ -43,13 +43,13 @@
       "name": "Google Actualités — Burkina Faso",
       "kind": "rss",
       "status": "ok",
-      "articles": 61
+      "articles": 57
     },
     {
       "name": "Google Actualités — Mauritanie",
       "kind": "rss",
       "status": "ok",
-      "articles": 91
+      "articles": 78
     },
     {
       "name": "Google Actualités — Tchad",
@@ -72,14 +72,15 @@
     {
       "name": "ONU Info Afrique",
       "kind": "rss",
-      "status": "ok",
-      "articles": 30
+      "status": "error",
+      "articles": 0,
+      "error": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "name": "DW Afrique",
       "kind": "rss",
       "status": "ok",
-      "articles": 9
+      "articles": 13
     },
     {
       "name": "Studio Tamani",
@@ -103,7 +104,7 @@
       "name": "LeFaso.net",
       "kind": "rss",
       "status": "ok",
-      "articles": 35
+      "articles": 56
     },
     {
       "name": "Sahara Médias",
@@ -114,9 +115,8 @@
     {
       "name": "Tchadinfos",
       "kind": "rss",
-      "status": "error",
-      "articles": 0,
-      "error": "Échec HTTP après 3 essais : HTTP Error 521:"
+      "status": "ok",
+      "articles": 10
     },
     {
       "name": "Journal du Mali",
@@ -159,13 +159,13 @@
       "name": "X indexé — @StudioTamani",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 8
+      "articles": 6
     },
     {
       "name": "X indexé — @Malijetactu",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 3
+      "articles": 5
     },
     {
       "name": "X indexé — @maliactu",
@@ -177,13 +177,13 @@
       "name": "X indexé — @actuniger",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 7
+      "articles": 8
     },
     {
       "name": "X indexé — @burkina24",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 25
+      "articles": 28
     },
     {
       "name": "X indexé — @ONUMauritanie",
@@ -198,13 +198,13 @@
       "articles": 8
     }
   ],
-  "articles_fetched": 742,
-  "unique_articles": 689,
-  "fresh_signals": 178,
+  "articles_fetched": 731,
+  "unique_articles": 676,
+  "fresh_signals": 227,
   "retained_signals": 250,
   "manual_events": 0,
   "published_events": 250,
-  "mapped_events": 125,
-  "generated_at_utc": "2026-12-27T13:55:03+00:00",
-  "duration_seconds": 40.02
+  "mapped_events": 102,
+  "generated_at_utc": "2026-12-29T15:23:54+00:00",
+  "duration_seconds": 37.45
 }
