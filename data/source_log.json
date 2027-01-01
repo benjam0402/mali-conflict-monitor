@@ -1,6 +1,6 @@
 {
-  "window_start": "2026-11-16",
-  "publication_cutoff": "2026-12-29",
+  "window_start": "2026-11-17",
+  "publication_cutoff": "2026-12-30",
   "lookback_days": 14,
   "retention_days": 45,
   "min_days_delay": 2,
@@ -31,7 +31,7 @@
       "name": "Google Actualités — Mali",
       "kind": "rss",
       "status": "ok",
-      "articles": 63
+      "articles": 61
     },
     {
       "name": "Google Actualités — Niger",
@@ -49,7 +49,7 @@
       "name": "Google Actualités — Mauritanie",
       "kind": "rss",
       "status": "ok",
-      "articles": 68
+      "articles": 60
     },
     {
       "name": "Google Actualités — Tchad",
@@ -79,7 +79,7 @@
       "name": "DW Afrique",
       "kind": "rss",
       "status": "ok",
-      "articles": 12
+      "articles": 11
     },
     {
       "name": "Studio Tamani",
@@ -103,7 +103,7 @@
       "name": "LeFaso.net",
       "kind": "rss",
       "status": "ok",
-      "articles": 81
+      "articles": 80
     },
     {
       "name": "Sahara Médias",
@@ -158,13 +158,13 @@
       "name": "X indexé — @StudioTamani",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 8
+      "articles": 6
     },
     {
       "name": "X indexé — @Malijetactu",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 7
+      "articles": 8
     },
     {
       "name": "X indexé — @maliactu",
@@ -176,13 +176,13 @@
       "name": "X indexé — @actuniger",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 11
+      "articles": 12
     },
     {
       "name": "X indexé — @burkina24",
       "kind": "social_rss",
       "status": "ok",
-      "articles": 28
+      "articles": 29
     },
     {
       "name": "X indexé — @ONUMauritanie",
@@ -197,13 +197,13 @@
       "articles": 13
     }
   ],
-  "articles_fetched": 778,
-  "unique_articles": 722,
-  "fresh_signals": 230,
+  "articles_fetched": 767,
+  "unique_articles": 719,
+  "fresh_signals": 244,
   "retained_signals": 250,
   "manual_events": 0,
   "published_events": 250,
   "mapped_events": 93,
-  "generated_at_utc": "2026-12-31T14:52:07+00:00",
-  "duration_seconds": 40.42
+  "generated_at_utc": "2027-01-01T15:19:43+00:00",
+  "duration_seconds": 39.02
 }
